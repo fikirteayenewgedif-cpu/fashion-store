@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopian Holiday Collection - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Holiday Collection Page -->
+    <div class="category-page">
+        <div class="category-header">
+            <h1><i class="fas fa-star"></i> <span data-en="Ethiopian Holiday Collection" data-am="የኢትዮጵያ በዓል ስብስብ">Ethiopian Holiday Collection</span></h1>
+            <p data-en="Festive attire for Timkat, Meskel, Ethiopian New Year and other celebrations with traditional elegance" data-am="ለጥምቀት፣ መስቀል፣ የኢትዮጵያ አዲስ ዓመት እና ሌሎች በዓላት ከባህላዊ ውበት ጋር የበዓል ልብሶች">Festive attire for Timkat, Meskel, Ethiopian New Year and other celebrations with traditional elegance</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-section">
+                <h3 data-en="Filter Holiday Collection" data-am="የበዓል ስብስብን ያጣሩ">Filter Holiday Collection</h3>
+                <div class="filter-options">
+                    <select id="holidayFilter">
+                        <option value="all" data-en="All Holidays" data-am="ሁሉም በዓላት">All Holidays</option>
+                        <option value="timkat" data-en="Timkat (Epiphany)" data-am="ጥምቀት">Timkat (Epiphany)</option>
+                        <option value="meskel" data-en="Meskel (Finding of True Cross)" data-am="መስቀል">Meskel (Finding of True Cross)</option>
+                        <option value="enkutatash" data-en="Enkutatash (New Year)" data-am="እንቁጣጣሽ (አዲስ ዓመት)">Enkutatash (New Year)</option>
+                        <option value="easter" data-en="Ethiopian Easter" data-am="የኢትዮጵያ ፋሲካ">Ethiopian Easter</option>
+                        <option value="christmas" data-en="Ethiopian Christmas" data-am="የኢትዮጵያ ገና">Ethiopian Christmas</option>
+                    </select>
+                    <select id="categoryFilter">
+                        <option value="all" data-en="All Categories" data-am="ሁሉም ምድቦች">All Categories</option>
+                        <option value="women" data-en="Women" data-am="ሴቶች">Women</option>
+                        <option value="men" data-en="Men" data-am="ወንዶች">Men</option>
+                        <option value="children" data-en="Children" data-am="ልጆች">Children</option>
+                        <option value="family" data-en="Family Sets" data-am="የቤተሰብ ስብስቦች">Family Sets</option>
+                    </select>
+                    <select id="styleFilter">
+                        <option value="all" data-en="All Styles" data-am="ሁሉም ዘይቤዎች">All Styles</option>
+                        <option value="traditional" data-en="Traditional" data-am="ባህላዊ">Traditional</option>
+                        <option value="modern" data-en="Modern" data-am="ዘመናዊ">Modern</option>
+                        <option value="ceremonial" data-en="Ceremonial" data-am="ሥነ ሥርዓታዊ">Ceremonial</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all" data-en="All Prices" data-am="ሁሉም ዋጋዎች">All Prices</option>
+                        <option value="0-5000" data-en="Under 5,000 ETB" data-am="ከ5,000 ብር በታች">Under 5,000 ETB</option>
+                        <option value="5000-15000" data-en="5,000 - 15,000 ETB" data-am="5,000 - 15,000 ብር">5,000 - 15,000 ETB</option>
+                        <option value="15000-30000" data-en="15,000 - 30,000 ETB" data-am="15,000 - 30,000 ብር">15,000 - 30,000 ETB</option>
+                        <option value="30000+" data-en="Above 30,000 ETB" data-am="ከ30,000 ብር በላይ">Above 30,000 ETB</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Timkat Ceremonial Dress -->
+            <div class="product-card" data-holiday="timkat" data-category="women" data-style="ceremonial" data-price="25000">
+                <div class="product-image">
+                    <div class="placeholder-image timkat-dress-image">
+                        <i class="fas fa-water"></i>
+                        <span data-en="Timkat Ceremonial Dress" data-am="የጥምቀት ሥነ ሥርዓት ቀሚስ">Timkat Ceremonial Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Timkat Ceremonial Dress" data-am="የጥምቀት ሥነ ሥርዓት ቀሚስ">Timkat Ceremonial Dress</h3>
+                    <p data-en="Elegant white traditional dress for Timkat celebration with blue and gold embroidery representing water and divinity" data-am="ውሃን እና መለኮትን የሚወክሉ ሰማያዊ እና ወርቃማ ጥልፍ ያለው ለጥምቀት በዓል ውብ ነጭ ባህላዊ ቀሚስ">Elegant white traditional dress for Timkat celebration with blue and gold embroidery representing water and divinity</p>
+                    <div class="product-price">25,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(36 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Meskel Festival Outfit -->
+            <div class="product-card" data-holiday="meskel" data-category="men" data-style="traditional" data-price="18000">
+                <div class="product-image">
+                    <div class="placeholder-image holiday-collection">
+                        <i class="fas fa-cross"></i>
+                        <span data-en="Meskel Festival Outfit" data-am="የመስቀል በዓል ልብስ">Meskel Festival Outfit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Meskel Festival Men's Outfit" data-am="የመስቀል በዓል የወንዶች ልብስ">Meskel Festival Men's Outfit</h3>
+                    <p data-en="Traditional Ethiopian men's attire for Meskel celebration with cross patterns and golden accents" data-am="የመስቀል ንድፎች እና ወርቃማ ማስዋቢያዎች ያሉት ለመስቀል በዓል ባህላዊ የኢትዮጵያ የወንዶች ልብስ">Traditional Ethiopian men's attire for Meskel celebration with cross patterns and golden accents</p>
+                    <div class="product-price">18,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(28 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enkutatash New Year Dress -->
+            <div class="product-card" data-holiday="enkutatash" data-category="women" data-style="traditional" data-price="22000">
+                <div class="product-image">
+                    <div class="placeholder-image holiday-collection">
+                        <i class="fas fa-seedling"></i>
+                        <span data-en="Enkutatash New Year Dress" data-am="የእንቁጣጣሽ አዲስ ዓመት ቀሚስ">Enkutatash New Year Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Enkutatash New Year Dress" data-am="የእንቁጣጣሽ አዲስ ዓመት ቀሚስ">Enkutatash New Year Dress</h3>
+                    <p data-en="Vibrant traditional dress for Ethiopian New Year with floral patterns symbolizing new beginnings and prosperity" data-am="አዲስ ጅምሮችን እና ብልጽግናን የሚያመለክቱ የአበባ ንድፎች ያሉት ለኢትዮጵያ አዲስ ዓመት ደማቅ ባህላዊ ቀሚስ">Vibrant traditional dress for Ethiopian New Year with floral patterns symbolizing new beginnings and prosperity</p>
+                    <div class="product-price">22,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(33 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Children's Holiday Set -->
+            <div class="product-card" data-holiday="christmas" data-category="children" data-style="traditional" data-price="8500">
+                <div class="product-image">
+                    <div class="placeholder-image holiday-collection">
+                        <i class="fas fa-child"></i>
+                        <span data-en="Children's Holiday Set" data-am="የልጆች በዓል ስብስብ">Children's Holiday Set</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Children's Ethiopian Christmas Set" data-am="የልጆች የኢትዮጵያ ገና ስብስብ">Children's Ethiopian Christmas Set</h3>
+                    <p data-en="Adorable traditional Ethiopian holiday outfits for children with festive colors and cultural patterns" data-am="የበዓል ቀለሞች እና ባህላዊ ንድፎች ያሏቸው ለልጆች የሚያምሩ ባህላዊ የኢትዮጵያ በዓል ልብሶች">Adorable traditional Ethiopian holiday outfits for children with festive colors and cultural patterns</p>
+                    <div class="product-price">8,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(41 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Easter Celebration Outfit -->
+            <div class="product-card" data-holiday="easter" data-category="family" data-style="ceremonial" data-price="35000">
+                <div class="product-image">
+                    <div class="placeholder-image holiday-collection">
+                        <i class="fas fa-dove"></i>
+                        <span data-en="Easter Family Set" data-am="የፋሲካ ቤተሰብ ስብስብ">Easter Family Set</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Ethiopian Easter Family Set" data-am="የኢትዮጵያ ፋሲካ ቤተሰብ ስብስብ">Ethiopian Easter Family Set</h3>
+                    <p data-en="Coordinated traditional Ethiopian Easter outfits for the whole family with resurrection symbolism and spring colors" data-am="የትንሳኤ ምልክቶች እና የፀደይ ቀለሞች ያሏቸው ለሙሉ ቤተሰብ የተቀናጁ ባህላዊ የኢትዮጵያ ፋሲካ ልብሶች">Coordinated traditional Ethiopian Easter outfits for the whole family with resurrection symbolism and spring colors</p>
+                    <div class="product-price">35,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(19 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Holiday Fusion -->
+            <div class="product-card" data-holiday="all" data-category="women" data-style="modern" data-price="16000">
+                <div class="product-image">
+                    <div class="placeholder-image holiday-collection">
+                        <i class="fas fa-sparkles"></i>
+                        <span data-en="Modern Holiday Fusion" data-am="ዘመናዊ የበዓል ድብልቅ">Modern Holiday Fusion</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Modern Holiday Fusion Dress" data-am="ዘመናዊ የበዓል ድብልቅ ቀሚስ">Modern Holiday Fusion Dress</h3>
+                    <p data-en="Contemporary Ethiopian holiday dress blending traditional elements with modern fashion for versatile celebration wear" data-am="ባህላዊ ንጥረ ነገሮችን ከዘመናዊ ፋሽን ጋር የሚያዋህድ ለተለያዩ በዓላት ተስማሚ ዘመናዊ የኢትዮጵያ በዓል ቀሚስ">Contemporary Ethiopian holiday dress blending traditional elements with modern fashion for versatile celebration wear</p>
+                    <div class="product-price">16,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(25 reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Holiday Calendar Section -->
+        <div class="category-cta">
+            <h2 data-en="Ethiopian Holiday Calendar" data-am="የኢትዮጵያ በዓላት ዘመን አቆጣጠር">Ethiopian Holiday Calendar</h2>
+            <p data-en="Plan ahead for all Ethiopian holidays with our seasonal collection. From Timkat to Meskel, we have the perfect traditional attire for every celebration." data-am="በእኛ የወቅት ስብስብ ለሁሉም የኢትዮጵያ በዓላት ቀድመው ያቅዱ። ከጥምቀት እስከ መስቀል ድረስ ለእያንዳንዱ በዓል ፍጹም ባህላዊ ልብስ አለን።">Plan ahead for all Ethiopian holidays with our seasonal collection. From Timkat to Meskel, we have the perfect traditional attire for every celebration.</p>
+            <div class="hero-buttons">
+                <a href="custom-design.html" class="btn-primary" data-en="Custom Holiday Attire" data-am="ብጁ የበዓል ልብስ">Custom Holiday Attire</a>
+                <a href="contact.html" class="btn-secondary" data-en="Holiday Planning" data-am="የበዓል እቅድ">Holiday Planning</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    <script src="js/language.js"></script>
+</body>
+</html>

@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Design - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Custom Design Page -->
+    <div class="design-container">
+        <div class="design-header">
+            <h1><i class="fas fa-palette"></i> <span data-en="Ethiopian Custom Design Request" data-am="የኢትዮጵያ ልዩ ዲዛይን ጥያቄ">Ethiopian Custom Design Request</span></h1>
+            <p data-en="Create your perfect Ethiopian traditional garment with our expert designers and master tailors" data-am="በእኛ ባለሙያ ዲዛይነሮች እና ዋና ሰፊዎች ጋር ፍጹም የኢትዮጵያ ባህላዊ ልብስዎን ይፍጠሩ">Create your perfect Ethiopian traditional garment with our expert designers and master tailors</p>
+        </div>
+        
+        <div class="design-wizard">
+            <div class="wizard-steps">
+                <div class="step active" data-step="1">
+                    <span class="step-number">1</span>
+                    <span class="step-title" data-en="Category" data-am="ምድብ">Category</span>
+                </div>
+                <div class="step" data-step="2">
+                    <span class="step-number">2</span>
+                    <span class="step-title" data-en="Design" data-am="ዲዛይን">Design</span>
+                </div>
+                <div class="step" data-step="3">
+                    <span class="step-number">3</span>
+                    <span class="step-title" data-en="Details" data-am="ዝርዝሮች">Details</span>
+                </div>
+                <div class="step" data-step="4">
+                    <span class="step-number">4</span>
+                    <span class="step-title" data-en="Review" data-am="ግምገማ">Review</span>
+                </div>
+            </div>
+            
+            <form id="customDesignForm" class="design-form">
+                <!-- Step 1: Category Selection -->
+                <div class="step-content active" id="step1">
+                    <h3 data-en="Select Category & Garment Type" data-am="ምድብ እና የልብስ አይነት ይምረጡ">Select Category & Garment Type</h3>
+                    <div class="category-selection">
+                        <div class="category-options">
+                            <label class="category-option">
+                                <input type="radio" name="category" value="women" required>
+                                <div class="option-card">
+                                    <i class="fas fa-female"></i>
+                                    <h4 data-en="Women" data-am="ሴቶች">Women</h4>
+                                    <p data-en="Traditional Habesha Kemis, Modern Dresses" data-am="ባህላዊ ሀበሻ ቀሚስ፣ ዘመናዊ ቀሚሶች">Traditional Habesha Kemis, Modern Dresses</p>
+                                </div>
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" name="category" value="men" required>
+                                <div class="option-card">
+                                    <i class="fas fa-male"></i>
+                                    <h4 data-en="Men" data-am="ወንዶች">Men</h4>
+                                    <p data-en="Traditional Suits, Cultural Shirts" data-am="ባህላዊ ሱቶች፣ ባህላዊ ሸሚዞች">Traditional Suits, Cultural Shirts</p>
+                                </div>
+                            </label>
+                            <label class="category-option">
+                                <input type="radio" name="category" value="children" required>
+                                <div class="option-card">
+                                    <i class="fas fa-child"></i>
+                                    <h4 data-en="Children" data-am="ልጆች">Children</h4>
+                                    <p data-en="Kids Traditional Wear, Festival Outfits" data-am="የልጆች ባህላዊ ልብስ፣ የበዓል ልብሶች">Kids Traditional Wear, Festival Outfits</p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="garment-selection" id="garmentSelection" style="display: none;">
+                        <h4 data-en="Select Garment Type" data-am="የልብስ አይነት ይምረጡ">Select Garment Type</h4>
+                        <div class="garment-options" id="garmentOptions">
+                            <!-- Garment options will be populated based on category -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2: Design Preferences -->
+                <div class="step-content" id="step2">
+                    <h3 data-en="Ethiopian Design Preferences" data-am="የኢትዮጵያ ዲዛይን ምርጫዎች">Ethiopian Design Preferences</h3>
+                    <div class="design-options">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="occasion" data-en="Occasion" data-am="አጋጣሚ">Occasion</label>
+                                <select id="occasion" name="occasion" required>
+                                    <option value="" data-en="Select Occasion" data-am="አጋጣሚ ይምረጡ">Select Occasion</option>
+                                    <option value="wedding" data-en="Wedding" data-am="ሰርግ">Wedding</option>
+                                    <option value="timkat" data-en="Timkat (Epiphany)" data-am="ጥምቀት">Timkat (Epiphany)</option>
+                                    <option value="meskel" data-en="Meskel" data-am="መስቀል">Meskel</option>
+                                    <option value="enkutatash" data-en="Enkutatash (New Year)" data-am="እንቁጣጣሽ">Enkutatash (New Year)</option>
+                                    <option value="business" data-en="Business/Formal" data-am="ንግድ/መደበኛ">Business/Formal</option>
+                                    <option value="casual" data-en="Casual" data-am="መደበኛ ያልሆነ">Casual</option>
+                                    <option value="cultural" data-en="Cultural Event" data-am="ባህላዊ ዝግጅት">Cultural Event</option>
+                                    <option value="other" data-en="Other" data-am="ሌላ">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="style" data-en="Style Preference" data-am="የዘይቤ ምርጫ">Style Preference</label>
+                                <select id="style" name="style" required>
+                                    <option value="" data-en="Select Style" data-am="ዘይቤ ይምረጡ">Select Style</option>
+                                    <option value="traditional" data-en="Traditional Ethiopian" data-am="ባህላዊ ኢትዮጵያዊ">Traditional Ethiopian</option>
+                                    <option value="modern" data-en="Modern Ethiopian" data-am="ዘመናዊ ኢትዮጵያዊ">Modern Ethiopian</option>
+                                    <option value="fusion" data-en="Ethiopian Fusion" data-am="ኢትዮጵያዊ ድብልቅ">Ethiopian Fusion</option>
+                                    <option value="regional" data-en="Regional Style" data-am="ክልላዊ ዘይቤ">Regional Style</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-en="Ethiopian Color Preferences" data-am="የኢትዮጵያ ቀለም ምርጫዎች">Ethiopian Color Preferences</label>
+                            <div class="color-palette">
+                                <label class="color-option">
+                                    <input type="checkbox" name="colors" value="white">
+                                    <span class="color-swatch" style="background-color: #ffffff; border: 1px solid #ddd;"></span>
+                                    <span data-en="White (Purity)" data-am="ነጭ (ንጽሕና)">White (Purity)</span>
+                                </label>
+                                <label class="color-option">
+                                    <input type="checkbox" name="colors" value="green">
+                                    <span class="color-swatch" style="background-color: #0F3D2E;"></span>
+                                    <span data-en="Ethiopian Green" data-am="የኢትዮጵያ አረንጓዴ">Ethiopian Green</span>
+                                </label>
+                                <label class="color-option">
+                                    <input type="checkbox" name="colors" value="gold">
+                                    <span class="color-swatch" style="background-color: #D4AF37;"></span>
+                                    <span data-en="Ethiopian Gold" data-am="የኢትዮጵያ ወርቅ">Ethiopian Gold</span>
+                                </label>
+                                <label class="color-option">
+                                    <input type="checkbox" name="colors" value="red">
+                                    <span class="color-swatch" style="background-color: #DA020E;"></span>
+                                    <span data-en="Ethiopian Red" data-am="የኢትዮጵያ ቀይ">Ethiopian Red</span>
+                                </label>
+                                <label class="color-option">
+                                    <input type="checkbox" name="colors" value="blue">
+                                    <span class="color-swatch" style="background-color: #0F47AF;"></span>
+                                    <span data-en="Royal Blue" data-am="ንጉሳዊ ሰማያዊ">Royal Blue</span>
+                                </label>
+                                <label class="color-option">
+                                    <input type="checkbox" name="colors" value="cream">
+                                    <span class="color-swatch" style="background-color: #FAF6F0;"></span>
+                                    <span data-en="Ethiopian Cream" data-am="የኢትዮጵያ ክሬም">Ethiopian Cream</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fabric" data-en="Fabric Preference" data-am="የጨርቅ ምርጫ">Fabric Preference</label>
+                                <select id="fabric" name="fabric">
+                                    <option value="" data-en="Select Fabric" data-am="ጨርቅ ይምረጡ">Select Fabric</option>
+                                    <option value="cotton" data-en="Ethiopian Cotton" data-am="የኢትዮጵያ ጥጥ">Ethiopian Cotton</option>
+                                    <option value="silk" data-en="Silk" data-am="ሐር">Silk</option>
+                                    <option value="linen" data-en="Linen" data-am="ተልባ">Linen</option>
+                                    <option value="handwoven" data-en="Handwoven Traditional" data-am="በእጅ የተሸመነ ባህላዊ">Handwoven Traditional</option>
+                                    <option value="blend" data-en="Cotton Blend" data-am="የጥጥ ድብልቅ">Cotton Blend</option>
+                                    <option value="luxury" data-en="Luxury Fabric" data-am="የቅንጦት ጨርቅ">Luxury Fabric</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="embroidery" data-en="Embroidery Style" data-am="የጥልፍ ዘይቤ">Embroidery Style</label>
+                                <select id="embroidery" name="embroidery">
+                                    <option value="" data-en="Select Embroidery" data-am="ጥልፍ ይምረጡ">Select Embroidery</option>
+                                    <option value="traditional" data-en="Traditional Ethiopian" data-am="ባህላዊ ኢትዮጵያዊ">Traditional Ethiopian</option>
+                                    <option value="cross" data-en="Cross Patterns" data-am="የመስቀል ንድፎች">Cross Patterns</option>
+                                    <option value="floral" data-en="Floral Motifs" data-am="የአበባ ንድፎች">Floral Motifs</option>
+                                    <option value="geometric" data-en="Geometric Patterns" data-am="ጂኦሜትሪክ ንድፎች">Geometric Patterns</option>
+                                    <option value="minimal" data-en="Minimal/Modern" data-am="አነስተኛ/ዘመናዊ">Minimal/Modern</option>
+                                    <option value="none" data-en="No Embroidery" data-am="ጥልፍ የለም">No Embroidery</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Design Details -->
+                <div class="step-content" id="step3">
+                    <h3 data-en="Design Details & Requirements" data-am="የዲዛይን ዝርዝሮች እና መስፈርቶች">Design Details & Requirements</h3>
+                    <div class="design-details">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="measurements" data-en="Measurement Profile" data-am="የመለኪያ መገለጫ">Measurement Profile</label>
+                                <select id="measurements" name="measurements" required>
+                                    <option value="" data-en="Select saved measurements" data-am="የተቀመጡ መለኪያዎችን ይምረጡ">Select saved measurements</option>
+                                    <option value="new" data-en="Create new measurements" data-am="አዲስ መለኪያዎች ይፍጠሩ">Create new measurements</option>
+                                </select>
+                                <small><a href="measurements.html" data-en="Manage measurement profiles" data-am="የመለኪያ መገለጫዎችን ያስተዳድሩ">Manage measurement profiles</a></small>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="budget" data-en="Budget Range (ETB)" data-am="የበጀት ክልል (ብር)">Budget Range (ETB)</label>
+                                <select id="budget" name="budget" required>
+                                    <option value="" data-en="Select Budget" data-am="በጀት ይምረጡ">Select Budget</option>
+                                    <option value="5000-10000" data-en="5,000 - 10,000 ETB" data-am="5,000 - 10,000 ብር">5,000 - 10,000 ETB</option>
+                                    <option value="10000-20000" data-en="10,000 - 20,000 ETB" data-am="10,000 - 20,000 ብር">10,000 - 20,000 ETB</option>
+                                    <option value="20000-35000" data-en="20,000 - 35,000 ETB" data-am="20,000 - 35,000 ብር">20,000 - 35,000 ETB</option>
+                                    <option value="35000-50000" data-en="35,000 - 50,000 ETB" data-am="35,000 - 50,000 ብር">35,000 - 50,000 ETB</option>
+                                    <option value="50000+" data-en="50,000+ ETB" data-am="50,000+ ብር">50,000+ ETB</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="deadline" data-en="Preferred Completion Date" data-am="የተመረጠ የማጠናቀቂያ ቀን">Preferred Completion Date</label>
+                                <input type="date" id="deadline" name="deadline" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="urgency" data-en="Urgency Level" data-am="የአስቸኳይነት ደረጃ">Urgency Level</label>
+                                <select id="urgency" name="urgency">
+                                    <option value="standard" data-en="Standard (3-4 weeks)" data-am="መደበኛ (3-4 ሳምንት)">Standard (3-4 weeks)</option>
+                                    <option value="priority" data-en="Priority (2-3 weeks)" data-am="ቅድሚያ (2-3 ሳምንት)">Priority (2-3 weeks)</option>
+                                    <option value="rush" data-en="Rush (1-2 weeks)" data-am="አስቸኳይ (1-2 ሳምንት)">Rush (1-2 weeks)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="inspiration" data-en="Design Inspiration Images" data-am="የዲዛይን መነሳሳት ምስሎች">Design Inspiration Images</label>
+                            <div class="file-upload">
+                                <input type="file" id="inspiration" name="inspiration" multiple accept="image/*">
+                                <label for="inspiration" class="upload-label">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <span data-en="Upload inspiration images" data-am="የመነሳሳት ምስሎችን ይስቀሉ">Upload inspiration images</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="description" data-en="Detailed Description" data-am="ዝርዝር መግለጫ">Detailed Description</label>
+                            <textarea id="description" name="description" rows="6" data-en="Describe your vision in detail. Include specific requirements, style elements, fit preferences, cultural significance, and any special features you want..." data-am="ራዕይዎን በዝርዝር ይግለጹ። ልዩ መስፈርቶችን፣ የዘይቤ ንጥረ ነገሮችን፣ የመጣጣም ምርጫዎችን፣ ባህላዊ ጠቀሜታን እና የሚፈልጓቸውን ልዩ ባህሪያት ያካትቱ..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="specialRequests" data-en="Special Requests" data-am="ልዩ ጥያቄዎች">Special Requests</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="3" data-en="Any special accommodations, accessibility needs, cultural considerations, or unique requirements..." data-am="ማንኛውም ልዩ አመቻቾች፣ የተደራሽነት ፍላጎቶች፣ ባህላዊ ግምቶች ወይም ልዩ መስፈርቶች..."></textarea>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 4: Review & Submit -->
+                <div class="step-content" id="step4">
+                    <h3 data-en="Review Your Ethiopian Design Request" data-am="የኢትዮጵያ ዲዛይን ጥያቄዎን ይገምግሙ">Review Your Ethiopian Design Request</h3>
+                    <div class="design-summary" id="designSummary">
+                        <!-- Summary will be populated by JavaScript -->
+                    </div>
+                    
+                    <div class="terms-agreement">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="designTerms" name="designTerms" required>
+                            <span class="checkmark"></span>
+                            <span data-en="I agree to the Custom Design Terms and understand that a 50% deposit is required to begin work" data-am="የብጁ ዲዛይን ውሎችን እስማማለሁ እና ስራ ለመጀመር 50% ተቀማጭ ገንዘብ እንደሚያስፈልግ ተረድቻለሁ">I agree to the Custom Design Terms and understand that a 50% deposit is required to begin work</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="wizard-navigation">
+                    <button type="button" class="btn-secondary" id="prevBtn" onclick="changeStep(-1)" data-en="Previous" data-am="ቀዳሚ">Previous</button>
+                    <button type="button" class="btn-primary" id="nextBtn" onclick="changeStep(1)" data-en="Next" data-am="ቀጣይ">Next</button>
+                    <button type="submit" class="btn-primary" id="submitBtn" style="display: none;" data-en="Submit Design Request" data-am="የዲዛይን ጥያቄ ያስገቡ">Submit Design Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    <script src="js/language.js"></script>
+    <script>
+        // Custom Design Wizard JavaScript
+        let currentStep = 1;
+        const totalSteps = 4;
+
+        function changeStep(direction) {
+            const currentStepElement = document.querySelector(`.step-content.active`);
+            const currentStepNav = document.querySelector(`.step.active`);
+            
+            // Validate current step before proceeding
+            if (direction > 0 && !validateStep(currentStep)) {
+                return;
+            }
+            
+            // Calculate new step
+            const newStep = currentStep + direction;
+            
+            if (newStep < 1 || newStep > totalSteps) {
+                return;
+            }
+            
+            // Hide current step
+            currentStepElement.classList.remove('active');
+            currentStepNav.classList.remove('active');
+            
+            // Show new step
+            const newStepElement = document.getElementById(`step${newStep}`);
+            const newStepNav = document.querySelector(`[data-step="${newStep}"]`);
+            
+            newStepElement.classList.add('active');
+            newStepNav.classList.add('active');
+            
+            currentStep = newStep;
+            
+            // Update navigation buttons
+            updateNavigationButtons();
+            
+            // Populate summary if on step 4
+            if (currentStep === 4) {
+                populateSummary();
+            }
+        }
+
+        function validateStep(step) {
+            const stepElement = document.getElementById(`step${step}`);
+            const requiredFields = stepElement.querySelectorAll('[required]');
+            
+            for (let field of requiredFields) {
+                if (!field.value && field.type !== 'radio' && field.type !== 'checkbox') {
+                    field.focus();
+                    return false;
+                }
+                
+                if (field.type === 'radio') {
+                    const radioGroup = stepElement.querySelectorAll(`[name="${field.name}"]`);
+                    const isChecked = Array.from(radioGroup).some(radio => radio.checked);
+                    if (!isChecked) {
+                        return false;
+                    }
+                }
+            }
+            
+            return true;
+        }
+
+        function updateNavigationButtons() {
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const submitBtn = document.getElementById('submitBtn');
+            
+            prevBtn.style.display = currentStep === 1 ? 'none' : 'inline-block';
+            nextBtn.style.display = currentStep === totalSteps ? 'none' : 'inline-block';
+            submitBtn.style.display = currentStep === totalSteps ? 'inline-block' : 'none';
+        }
+
+        function populateSummary() {
+            const form = document.getElementById('customDesignForm');
+            const formData = new FormData(form);
+            const summary = document.getElementById('designSummary');
+            
+            let summaryHTML = '<div class="summary-sections">';
+            
+            // Category and Garment
+            const category = formData.get('category');
+            const garment = formData.get('garment');
+            summaryHTML += `<div class="summary-section">
+                <h4>Category & Type</h4>
+                <p><strong>Category:</strong> ${category}</p>
+                ${garment ? `<p><strong>Garment:</strong> ${garment}</p>` : ''}
+            </div>`;
+            
+            // Design Preferences
+            const occasion = formData.get('occasion');
+            const style = formData.get('style');
+            const fabric = formData.get('fabric');
+            const embroidery = formData.get('embroidery');
+            
+            summaryHTML += `<div class="summary-section">
+                <h4>Design Preferences</h4>
+                <p><strong>Occasion:</strong> ${occasion}</p>
+                <p><strong>Style:</strong> ${style}</p>
+                <p><strong>Fabric:</strong> ${fabric}</p>
+                <p><strong>Embroidery:</strong> ${embroidery}</p>
+            </div>`;
+            
+            // Colors
+            const colors = formData.getAll('colors');
+            if (colors.length > 0) {
+                summaryHTML += `<div class="summary-section">
+                    <h4>Colors</h4>
+                    <p>${colors.join(', ')}</p>
+                </div>`;
+            }
+            
+            // Details
+            const budget = formData.get('budget');
+            const deadline = formData.get('deadline');
+            const urgency = formData.get('urgency');
+            
+            summaryHTML += `<div class="summary-section">
+                <h4>Project Details</h4>
+                <p><strong>Budget:</strong> ${budget} ETB</p>
+                <p><strong>Deadline:</strong> ${deadline}</p>
+                <p><strong>Urgency:</strong> ${urgency}</p>
+            </div>`;
+            
+            summaryHTML += '</div>';
+            summary.innerHTML = summaryHTML;
+        }
+
+        // Category selection handler
+        document.addEventListener('change', function(e) {
+            if (e.target.name === 'category') {
+                const category = e.target.value;
+                const garmentSelection = document.getElementById('garmentSelection');
+                const garmentOptions = document.getElementById('garmentOptions');
+                
+                // Show garment selection
+                garmentSelection.style.display = 'block';
+                
+                // Populate garment options based on category
+                let options = '';
+                if (category === 'women') {
+                    options = `
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="habesha-kemis" required>
+                            <div class="option-card">
+                                <i class="fas fa-female"></i>
+                                <h4>Habesha Kemis</h4>
+                            </div>
+                        </label>
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="modern-dress" required>
+                            <div class="option-card">
+                                <i class="fas fa-dress"></i>
+                                <h4>Modern Dress</h4>
+                            </div>
+                        </label>
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="cultural-outfit" required>
+                            <div class="option-card">
+                                <i class="fas fa-star"></i>
+                                <h4>Cultural Outfit</h4>
+                            </div>
+                        </label>
+                    `;
+                } else if (category === 'men') {
+                    options = `
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="traditional-suit" required>
+                            <div class="option-card">
+                                <i class="fas fa-user-tie"></i>
+                                <h4>Traditional Suit</h4>
+                            </div>
+                        </label>
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="cultural-shirt" required>
+                            <div class="option-card">
+                                <i class="fas fa-tshirt"></i>
+                                <h4>Cultural Shirt</h4>
+                            </div>
+                        </label>
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="modern-wear" required>
+                            <div class="option-card">
+                                <i class="fas fa-briefcase"></i>
+                                <h4>Modern Wear</h4>
+                            </div>
+                        </label>
+                    `;
+                } else if (category === 'children') {
+                    options = `
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="traditional-outfit" required>
+                            <div class="option-card">
+                                <i class="fas fa-child"></i>
+                                <h4>Traditional Outfit</h4>
+                            </div>
+                        </label>
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="festival-wear" required>
+                            <div class="option-card">
+                                <i class="fas fa-star"></i>
+                                <h4>Festival Wear</h4>
+                            </div>
+                        </label>
+                        <label class="category-option">
+                            <input type="radio" name="garment" value="casual-wear" required>
+                            <div class="option-card">
+                                <i class="fas fa-tshirt"></i>
+                                <h4>Casual Wear</h4>
+                            </div>
+                        </label>
+                    `;
+                }
+                
+                garmentOptions.innerHTML = options;
+            }
+        });
+
+        // Form submission handler
+        document.getElementById('customDesignForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Show success message
+            alert('Your custom design request has been submitted successfully! We will contact you within 24 hours to discuss your project.');
+            
+            // Redirect to home page
+            window.location.href = 'index.html';
+        });
+
+        // Initialize navigation buttons
+        updateNavigationButtons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethiopian Wedding Collection - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Wedding Collection Page -->
+    <div class="category-page">
+        <div class="category-header">
+            <h1><i class="fas fa-heart"></i> <span data-en="Ethiopian Wedding Collection" data-am="የኢትዮጵያ ሰርግ ስብስብ">Ethiopian Wedding Collection</span></h1>
+            <p data-en="Exquisite traditional Ethiopian wedding attire with intricate embroidery and cultural designs for your special day" data-am="ለልዩ ቀንዎ ውብ ጥልፍ እና ባህላዊ ዲዛይኖች ያሉት ውብ ባህላዊ የኢትዮጵያ ሰርግ ልብስ">Exquisite traditional Ethiopian wedding attire with intricate embroidery and cultural designs for your special day</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-section">
+                <h3 data-en="Filter Wedding Collection" data-am="የሰርግ ስብስብን ያጣሩ">Filter Wedding Collection</h3>
+                <div class="filter-options">
+                    <select id="categoryFilter">
+                        <option value="all" data-en="All Categories" data-am="ሁሉም ምድቦች">All Categories</option>
+                        <option value="bride" data-en="Bride" data-am="ሙሽሪት">Bride</option>
+                        <option value="groom" data-en="Groom" data-am="ሙሽራ">Groom</option>
+                        <option value="bridal-party" data-en="Bridal Party" data-am="የሰርግ ቡድን">Bridal Party</option>
+                        <option value="family" data-en="Family" data-am="ቤተሰብ">Family</option>
+                    </select>
+                    <select id="styleFilter">
+                        <option value="all" data-en="All Styles" data-am="ሁሉም ዘይቤዎች">All Styles</option>
+                        <option value="traditional" data-en="Traditional" data-am="ባህላዊ">Traditional</option>
+                        <option value="modern" data-en="Modern" data-am="ዘመናዊ">Modern</option>
+                        <option value="fusion" data-en="Fusion" data-am="ድብልቅ">Fusion</option>
+                    </select>
+                    <select id="regionFilter">
+                        <option value="all" data-en="All Regions" data-am="ሁሉም ክልሎች">All Regions</option>
+                        <option value="amhara" data-en="Amhara" data-am="አማራ">Amhara</option>
+                        <option value="tigray" data-en="Tigray" data-am="ትግራይ">Tigray</option>
+                        <option value="oromia" data-en="Oromia" data-am="ኦሮሚያ">Oromia</option>
+                        <option value="southern" data-en="Southern Nations" data-am="ደቡብ ብሔሮች">Southern Nations</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all" data-en="All Prices" data-am="ሁሉም ዋጋዎች">All Prices</option>
+                        <option value="0-10000" data-en="Under 10,000 ETB" data-am="ከ10,000 ብር በታች">Under 10,000 ETB</option>
+                        <option value="10000-25000" data-en="10,000 - 25,000 ETB" data-am="10,000 - 25,000 ብር">10,000 - 25,000 ETB</option>
+                        <option value="25000-50000" data-en="25,000 - 50,000 ETB" data-am="25,000 - 50,000 ብር">25,000 - 50,000 ETB</option>
+                        <option value="50000+" data-en="Above 50,000 ETB" data-am="ከ50,000 ብር በላይ">Above 50,000 ETB</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Bridal Habesha Kemis -->
+            <div class="product-card" data-category="bride" data-style="traditional" data-region="amhara" data-price="35000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-dress-image">
+                        <i class="fas fa-crown"></i>
+                        <span data-en="Bridal Habesha Kemis" data-am="የሙሽሪት ሀበሻ ቀሚስ">Bridal Habesha Kemis</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Luxury Bridal Habesha Kemis" data-am="የቅንጦት ሙሽሪት ሀበሻ ቀሚስ">Luxury Bridal Habesha Kemis</h3>
+                    <p data-en="Exquisite traditional Ethiopian bridal dress with gold thread embroidery and precious stone details" data-am="በወርቅ ክር ጥልፍ እና በውድ ድንጋይ ዝርዝሮች ያለው ውብ ባህላዊ የኢትዮጵያ ሙሽሪት ቀሚስ">Exquisite traditional Ethiopian bridal dress with gold thread embroidery and precious stone details</p>
+                    <div class="product-price">35,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(42 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Groom Traditional Suit -->
+            <div class="product-card" data-category="groom" data-style="traditional" data-region="amhara" data-price="28000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-collection">
+                        <i class="fas fa-user-tie"></i>
+                        <span data-en="Groom Traditional Suit" data-am="የሙሽራ ባህላዊ ሱት">Groom Traditional Suit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Groom Traditional Ethiopian Suit" data-am="የሙሽራ ባህላዊ የኢትዮጵያ ሱት">Groom Traditional Ethiopian Suit</h3>
+                    <p data-en="Elegant traditional Ethiopian groom suit with intricate patterns and cultural embroidery" data-am="ውብ ንድፎች እና ባህላዊ ጥልፍ ያለው ውብ ባህላዊ የኢትዮጵያ ሙሽራ ሱት">Elegant traditional Ethiopian groom suit with intricate patterns and cultural embroidery</p>
+                    <div class="product-price">28,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(38 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Fusion Wedding Dress -->
+            <div class="product-card" data-category="bride" data-style="fusion" data-region="all" data-price="42000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-collection">
+                        <i class="fas fa-gem"></i>
+                        <span data-en="Modern Fusion Wedding Dress" data-am="ዘመናዊ ድብልቅ የሰርግ ቀሚስ">Modern Fusion Wedding Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Modern Fusion Wedding Dress" data-am="ዘመናዊ ድብልቅ የሰርግ ቀሚስ">Modern Fusion Wedding Dress</h3>
+                    <p data-en="Contemporary wedding dress blending Ethiopian traditional elements with modern bridal fashion" data-am="የኢትዮጵያ ባህላዊ ንጥረ ነገሮችን ከዘመናዊ የሰርግ ፋሽን ጋር የሚያዋህድ ዘመናዊ የሰርግ ቀሚስ">Contemporary wedding dress blending Ethiopian traditional elements with modern bridal fashion</p>
+                    <div class="product-price">42,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(29 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bridesmaid Dress -->
+            <div class="product-card" data-category="bridal-party" data-style="traditional" data-region="oromia" data-price="18000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-collection">
+                        <i class="fas fa-users"></i>
+                        <span data-en="Bridesmaid Traditional Dress" data-am="የሰርግ ዘመድ ባህላዊ ቀሚስ">Bridesmaid Traditional Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Bridesmaid Traditional Dress" data-am="የሰርግ ዘመድ ባህላዊ ቀሚስ">Bridesmaid Traditional Dress</h3>
+                    <p data-en="Coordinated traditional Ethiopian dresses for bridesmaids with matching cultural patterns" data-am="ተመሳሳይ ባህላዊ ንድፎች ያሏቸው ለሰርግ ዘመዶች የተቀናጁ ባህላዊ የኢትዮጵያ ቀሚሶች">Coordinated traditional Ethiopian dresses for bridesmaids with matching cultural patterns</p>
+                    <div class="product-price">18,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(24 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Family Wedding Attire -->
+            <div class="product-card" data-category="family" data-style="traditional" data-region="tigray" data-price="22000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-collection">
+                        <i class="fas fa-home"></i>
+                        <span data-en="Family Wedding Attire" data-am="የቤተሰብ ሰርግ ልብስ">Family Wedding Attire</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Family Wedding Attire Set" data-am="የቤተሰብ ሰርግ ልብስ ስብስብ">Family Wedding Attire Set</h3>
+                    <p data-en="Coordinated traditional Ethiopian wedding outfits for family members with regional designs" data-am="ከክልላዊ ዲዛይኖች ጋር ለቤተሰብ አባላት የተቀናጁ ባህላዊ የኢትዮጵያ ሰርግ ልብሶች">Coordinated traditional Ethiopian wedding outfits for family members with regional designs</p>
+                    <div class="product-price">22,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(31 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wedding Accessories Set -->
+            <div class="product-card" data-category="bride" data-style="traditional" data-region="all" data-price="15000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-collection">
+                        <i class="fas fa-ring"></i>
+                        <span data-en="Wedding Accessories Set" data-am="የሰርግ መለዋወጫዎች ስብስብ">Wedding Accessories Set</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Traditional Wedding Accessories" data-am="ባህላዊ የሰርግ መለዋወጫዎች">Traditional Wedding Accessories</h3>
+                    <p data-en="Complete set of traditional Ethiopian wedding accessories including jewelry, headpieces, and ceremonial items" data-am="ጌጣጌጦችን፣ የራስ ጌጦችን እና የሥነ ሥርዓት እቃዎችን ጨምሮ ሙሉ የባህላዊ የኢትዮጵያ ሰርግ መለዋወጫዎች ስብስብ">Complete set of traditional Ethiopian wedding accessories including jewelry, headpieces, and ceremonial items</p>
+                    <div class="product-price">15,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(27 reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wedding Services Section -->
+        <div class="category-cta">
+            <h2 data-en="Complete Wedding Package Services" data-am="ሙሉ የሰርግ ፓኬጅ አገልግሎቶች">Complete Wedding Package Services</h2>
+            <p data-en="Let us handle your entire wedding party's attire with our comprehensive Ethiopian wedding collection and custom tailoring services." data-am="በእኛ ሰፊ የኢትዮጵያ ሰርግ ስብስብ እና ብጁ የልብስ ስፌት አገልግሎቶች የሰርግ ድግስዎን ሙሉ ልብስ እንንከባከብ።">Let us handle your entire wedding party's attire with our comprehensive Ethiopian wedding collection and custom tailoring services.</p>
+            <div class="hero-buttons">
+                <a href="custom-design.html" class="btn-primary" data-en="Plan Wedding Attire" data-am="የሰርግ ልብስ አቅድ">Plan Wedding Attire</a>
+                <a href="contact.html" class="btn-secondary" data-en="Consultation" data-am="ምክክር">Consultation</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    <script src="js/language.js"></script>
+</body>
+</html>

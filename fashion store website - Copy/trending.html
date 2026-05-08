@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trending Ethiopian Fashion - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" class="active" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Trending Styles Page -->
+    <div class="trending-page">
+        <div class="trending-header">
+            <h1><i class="fas fa-fire"></i> <span data-en="Trending Ethiopian Fashion" data-am="ዘመናዊ የኢትዮጵያ ፋሽን">Trending Ethiopian Fashion</span></h1>
+            <p data-en="Discover the latest Ethiopian fashion trends blending traditional elegance with contemporary style" data-am="ባህላዊ ውበትን ከዘመናዊ ዘይቤ ጋር የሚያዋህዱ የኢትዮጵያ ፋሽን አዝማሚያዎችን ያግኙ">Discover the latest Ethiopian fashion trends blending traditional elegance with contemporary style</p>
+        </div>
+        
+        <div class="trending-filters">
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all" data-en="All Trends" data-am="ሁሉም አዝማሚያዎች">All Trends</button>
+                <button class="filter-tab" data-filter="seasonal" data-en="Seasonal" data-am="ወቅታዊ">Seasonal</button>
+                <button class="filter-tab" data-filter="celebrity" data-en="Celebrity Inspired" data-am="ታዋቂ ሰዎች ያነሳሱ">Celebrity Inspired</button>
+                <button class="filter-tab" data-filter="runway" data-en="Runway Fashion" data-am="የመንገድ ላይ ፋሽን">Runway Fashion</button>
+                <button class="filter-tab" data-filter="street" data-en="Street Style" data-am="የመንገድ ዘይቤ">Street Style</button>
+            </div>
+        </div>
+        
+        <div class="trending-grid">
+            <!-- Seasonal Ethiopian Fashion -->
+            <div class="trend-card" data-category="seasonal">
+                <div class="trend-image">
+                    <div class="placeholder-image seasonal-trend-image">
+                        <i class="fas fa-leaf"></i>
+                        <span data-en="Ethiopian Seasonal Collection" data-am="የኢትዮጵያ ወቅታዊ ስብስብ">Ethiopian Seasonal Collection</span>
+                    </div>
+                    <div class="trend-badge hot" data-en="Hot" data-am="ሞቅ">Hot</div>
+                </div>
+                <div class="trend-content">
+                    <h3 data-en="Timkat Season White Collection" data-am="የጥምቀት ወቅት ነጭ ስብስብ">Timkat Season White Collection</h3>
+                    <p data-en="Pure white traditional Ethiopian dresses perfect for Timkat celebrations with intricate embroidery and modern cuts" data-am="ለጥምቀት በዓላት ተስማሚ የሆኑ ውብ ጥልፍ እና ዘመናዊ መቁረጫ ያላቸው ንጹህ ነጭ ባህላዊ የኢትዮጵያ ቀሚሶች">Pure white traditional Ethiopian dresses perfect for Timkat celebrations with intricate embroidery and modern cuts</p>
+                    <div class="trend-stats">
+                        <span class="popularity"><i class="fas fa-heart"></i> <span data-en="1.2k likes" data-am="1.2ሺ ወዳጆች">1.2k likes</span></span>
+                        <span class="orders"><i class="fas fa-shopping-bag"></i> <span data-en="89 orders" data-am="89 ትዕዛዞች">89 orders</span></span>
+                    </div>
+                    <div class="trend-actions">
+                        <a href="custom-design.html?trend=timkat-collection" class="btn-primary" data-en="Customize This Style" data-am="ይህንን ዘይቤ ያበጁ">Customize This Style</a>
+                        <button class="btn-secondary" onclick="saveToWishlist('timkat-collection')" data-en="Save to Wishlist" data-am="ወደ ምኞት ዝርዝር አስቀምጥ">Save to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Celebrity Inspired Ethiopian Fashion -->
+            <div class="trend-card" data-category="celebrity">
+                <div class="trend-image">
+                    <div class="placeholder-image celebrity-trend-image">
+                        <i class="fas fa-star"></i>
+                        <span data-en="Celebrity Ethiopian Style" data-am="ታዋቂ የኢትዮጵያ ዘይቤ">Celebrity Ethiopian Style</span>
+                    </div>
+                    <div class="trend-badge trending" data-en="Trending" data-am="አዝማሚያ">Trending</div>
+                </div>
+                <div class="trend-content">
+                    <h3 data-en="Modern Habesha Kemis Fusion" data-am="ዘመናዊ ሀበሻ ቀሚስ ድብልቅ">Modern Habesha Kemis Fusion</h3>
+                    <p data-en="Celebrity-inspired modern interpretation of traditional Habesha kemis with contemporary silhouettes and luxury fabrics" data-am="ከዘመናዊ ቅርጾች እና የቅንጦት ጨርቆች ጋር የታዋቂ ሰዎች ያነሳሱ ዘመናዊ የባህላዊ ሀበሻ ቀሚስ ትርጓሜ">Celebrity-inspired modern interpretation of traditional Habesha kemis with contemporary silhouettes and luxury fabrics</p>
+                    <div class="trend-stats">
+                        <span class="popularity"><i class="fas fa-heart"></i> <span data-en="956 likes" data-am="956 ወዳጆች">956 likes</span></span>
+                        <span class="orders"><i class="fas fa-shopping-bag"></i> <span data-en="67 orders" data-am="67 ትዕዛዞች">67 orders</span></span>
+                    </div>
+                    <div class="trend-actions">
+                        <a href="custom-design.html?trend=modern-habesha" class="btn-primary" data-en="Customize This Style" data-am="ይህንን ዘይቤ ያበጁ">Customize This Style</a>
+                        <button class="btn-secondary" onclick="saveToWishlist('modern-habesha')" data-en="Save to Wishlist" data-am="ወደ ምኞት ዝርዝር አስቀምጥ">Save to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Runway Ethiopian Fashion -->
+            <div class="trend-card" data-category="runway">
+                <div class="trend-image">
+                    <div class="placeholder-image runway-trend-image">
+                        <i class="fas fa-crown"></i>
+                        <span data-en="Ethiopian Runway Fashion" data-am="የኢትዮጵያ መንገድ ላይ ፋሽን">Ethiopian Runway Fashion</span>
+                    </div>
+                    <div class="trend-badge new" data-en="New" data-am="አዲስ">New</div>
+                </div>
+                <div class="trend-content">
+                    <h3 data-en="Avant-Garde Ethiopian Couture" data-am="አቫንት-ጋርድ የኢትዮጵያ ኩቱር">Avant-Garde Ethiopian Couture</h3>
+                    <p data-en="High-fashion runway pieces featuring bold Ethiopian patterns with architectural silhouettes and innovative draping techniques" data-am="ደፋር የኢትዮጵያ ንድፎችን ከስነ-ህንፃ ቅርጾች እና አዳዲስ የመሸፈኛ ቴክኒኮች ጋር የሚያሳዩ ከፍተኛ ፋሽን የመንገድ ላይ ቁርጥራጮች">High-fashion runway pieces featuring bold Ethiopian patterns with architectural silhouettes and innovative draping techniques</p>
+                    <div class="trend-stats">
+                        <span class="popularity"><i class="fas fa-heart"></i> <span data-en="743 likes" data-am="743 ወዳጆች">743 likes</span></span>
+                        <span class="orders"><i class="fas fa-shopping-bag"></i> <span data-en="34 orders" data-am="34 ትዕዛዞች">34 orders</span></span>
+                    </div>
+                    <div class="trend-actions">
+                        <a href="custom-design.html?trend=avant-garde-ethiopian" class="btn-primary" data-en="Customize This Style" data-am="ይህንን ዘይቤ ያበጁ">Customize This Style</a>
+                        <button class="btn-secondary" onclick="saveToWishlist('avant-garde-ethiopian')" data-en="Save to Wishlist" data-am="ወደ ምኞት ዝርዝር አስቀምጥ">Save to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Street Style Ethiopian Fashion -->
+            <div class="trend-card" data-category="street">
+                <div class="trend-image">
+                    <div class="placeholder-image street-trend-image">
+                        <i class="fas fa-road"></i>
+                        <span data-en="Ethiopian Street Style" data-am="የኢትዮጵያ የመንገድ ዘይቤ">Ethiopian Street Style</span>
+                    </div>
+                    <div class="trend-badge popular" data-en="Popular" data-am="ተወዳጅ">Popular</div>
+                </div>
+                <div class="trend-content">
+                    <h3 data-en="Urban Ethiopian Casual Wear" data-am="የከተማ የኢትዮጵያ መደበኛ ያልሆነ ልብስ">Urban Ethiopian Casual Wear</h3>
+                    <p data-en="Comfortable everyday wear incorporating Ethiopian motifs and colors perfect for modern urban lifestyle" data-am="ለዘመናዊ የከተማ አኗኗር ተስማሚ የሆኑ የኢትዮጵያ ንድፎችን እና ቀለሞችን የሚያካትት ምቹ የዕለት ተዕለት ልብስ">Comfortable everyday wear incorporating Ethiopian motifs and colors perfect for modern urban lifestyle</p>
+                    <div class="trend-stats">
+                        <span class="popularity"><i class="fas fa-heart"></i> <span data-en="1.5k likes" data-am="1.5ሺ ወዳጆች">1.5k likes</span></span>
+                        <span class="orders"><i class="fas fa-shopping-bag"></i> <span data-en="123 orders" data-am="123 ትዕዛዞች">123 orders</span></span>
+                    </div>
+                    <div class="trend-actions">
+                        <a href="custom-design.html?trend=urban-ethiopian" class="btn-primary" data-en="Customize This Style" data-am="ይህንን ዘይቤ ያበጁ">Customize This Style</a>
+                        <button class="btn-secondary" onclick="saveToWishlist('urban-ethiopian')" data-en="Save to Wishlist" data-am="ወደ ምኞት ዝርዝር አስቀምጥ">Save to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Seasonal Meskel Collection -->
+            <div class="trend-card" data-category="seasonal">
+                <div class="trend-image">
+                    <div class="placeholder-image meskel-trend-image">
+                        <i class="fas fa-cross"></i>
+                        <span data-en="Meskel Festival Fashion" data-am="የመስቀል በዓል ፋሽን">Meskel Festival Fashion</span>
+                    </div>
+                    <div class="trend-badge rising" data-en="Rising" data-am="እየጨመረ">Rising</div>
+                </div>
+                <div class="trend-content">
+                    <h3 data-en="Golden Cross Embroidered Collection" data-am="የወርቃማ መስቀል ጥልፍ ስብስብ">Golden Cross Embroidered Collection</h3>
+                    <p data-en="Elegant dresses featuring traditional Ethiopian cross patterns with golden thread embroidery for Meskel celebrations" data-am="ለመስቀል በዓላት በወርቃማ ክር ጥልፍ ባህላዊ የኢትዮጵያ መስቀል ንድፎች ያሉት ውብ ቀሚሶች">Elegant dresses featuring traditional Ethiopian cross patterns with golden thread embroidery for Meskel celebrations</p>
+                    <div class="trend-stats">
+                        <span class="popularity"><i class="fas fa-heart"></i> <span data-en="892 likes" data-am="892 ወዳጆች">892 likes</span></span>
+                        <span class="orders"><i class="fas fa-shopping-bag"></i> <span data-en="78 orders" data-am="78 ትዕዛዞች">78 orders</span></span>
+                    </div>
+                    <div class="trend-actions">
+                        <a href="custom-design.html?trend=meskel-collection" class="btn-primary" data-en="Customize This Style" data-am="ይህንን ዘይቤ ያበጁ">Customize This Style</a>
+                        <button class="btn-secondary" onclick="saveToWishlist('meskel-collection')" data-en="Save to Wishlist" data-am="ወደ ምኞት ዝርዝር አስቀምጥ">Save to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Celebrity Ethiopian Fusion -->
+            <div class="trend-card" data-category="celebrity">
+                <div class="trend-image">
+                    <div class="placeholder-image celebrity-fusion-image">
+                        <i class="fas fa-gem"></i>
+                        <span data-en="Celebrity Ethiopian Fusion" data-am="ታዋቂ የኢትዮጵያ ድብልቅ">Celebrity Ethiopian Fusion</span>
+                    </div>
+                    <div class="trend-badge hot" data-en="Hot" data-am="ሞቅ">Hot</div>
+                </div>
+                <div class="trend-content">
+                    <h3 data-en="Red Carpet Ethiopian Elegance" data-am="ቀይ ምንጣፍ የኢትዮጵያ ውበት">Red Carpet Ethiopian Elegance</h3>
+                    <p data-en="Glamorous evening wear inspired by Ethiopian celebrities featuring luxury fabrics and traditional Ethiopian jewelry accents" data-am="የቅንጦት ጨርቆች እና ባህላዊ የኢትዮጵያ ጌጣጌጥ ንክኪዎች ያሉት በኢትዮጵያ ታዋቂ ሰዎች ያነሳሱ ውብ የምሽት ልብሶች">Glamorous evening wear inspired by Ethiopian celebrities featuring luxury fabrics and traditional Ethiopian jewelry accents</p>
+                    <div class="trend-stats">
+                        <span class="popularity"><i class="fas fa-heart"></i> <span data-en="1.1k likes" data-am="1.1ሺ ወዳጆች">1.1k likes</span></span>
+                        <span class="orders"><i class="fas fa-shopping-bag"></i> <span data-en="56 orders" data-am="56 ትዕዛዞች">56 orders</span></span>
+                    </div>
+                    <div class="trend-actions">
+                        <a href="custom-design.html?trend=red-carpet-ethiopian" class="btn-primary" data-en="Customize This Style" data-am="ይህንን ዘይቤ ያበጁ">Customize This Style</a>
+                        <button class="btn-secondary" onclick="saveToWishlist('red-carpet-ethiopian')" data-en="Save to Wishlist" data-am="ወደ ምኞት ዝርዝር አስቀምጥ">Save to Wishlist</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="trending-insights">
+            <h2 data-en="Ethiopian Fashion Insights" data-am="የኢትዮጵያ ፋሽን ግንዛቤዎች">Ethiopian Fashion Insights</h2>
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <div class="insight-content">
+                        <h3 data-en="Color of the Season" data-am="የወቅቱ ቀለም">Color of the Season</h3>
+                        <p><strong data-en="Ethiopian Gold" data-am="የኢትዮጵያ ወርቅ">Ethiopian Gold</strong> <span data-en="is leading this season with 45% increase in custom requests" data-am="በዚህ ወቅት በብጁ ጥያቄዎች 45% ጭማሪ እየመራ ነው">is leading this season with 45% increase in custom requests</span></p>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="insight-content">
+                        <h3 data-en="Most Popular Style" data-am="በጣም ተወዳጅ ዘይቤ">Most Popular Style</h3>
+                        <p><strong data-en="Modern Habesha Kemis" data-am="ዘመናዊ ሀበሻ ቀሚስ">Modern Habesha Kemis</strong> <span data-en="continues to dominate with traditional elegance and contemporary fit" data-am="በባህላዊ ውበት እና ዘመናዊ መጠን መመራት ይቀጥላል">continues to dominate with traditional elegance and contemporary fit</span></p>
+                    </div>
+                </div>
+                
+                <div class="insight-card">
+                    <div class="insight-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="insight-content">
+                        <h3 data-en="Rising Trend" data-am="እየጨመረ ያለ አዝማሚያ">Rising Trend</h3>
+                        <p><strong data-en="Cultural Fusion Wear" data-am="ባህላዊ ድብልቅ ልብስ">Cultural Fusion Wear</strong> <span data-en="seeing 60% growth as Ethiopian diaspora embraces heritage fashion" data-am="የኢትዮጵያ ዲያስፖራ የቅርስ ፋሽንን ሲቀበል 60% ዕድገት እያየ ነው">seeing 60% growth as Ethiopian diaspora embraces heritage fashion</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="trend-newsletter">
+            <div class="newsletter-content">
+                <h2 data-en="Stay Ahead of Ethiopian Fashion Trends" data-am="የኢትዮጵያ ፋሽን አዝማሚያዎችን ቀድመው ይከተሉ">Stay Ahead of Ethiopian Fashion Trends</h2>
+                <p data-en="Get weekly Ethiopian fashion updates and exclusive style insights delivered to your inbox" data-am="ሳምንታዊ የኢትዮጵያ ፋሽን ዝመናዎች እና ልዩ የዘይቤ ግንዛቤዎች ወደ ኢሜይልዎ ይደርሳሉ">Get weekly Ethiopian fashion updates and exclusive style insights delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" data-en="Enter your email address" data-am="ኢሜይል አድራሻዎን ያስገቡ" required>
+                    <button type="submit" class="btn-primary" data-en="Subscribe" data-am="ይመዝገቡ">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="footer-logo-image">
+                        <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    </div>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/trending.js"></script>
+</body>
+</html>

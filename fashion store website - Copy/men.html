@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Men's Ethiopian Fashion - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Men's Category Page -->
+    <div class="category-page">
+        <div class="category-header">
+            <h1><i class="fas fa-male"></i> <span data-en="Men's Ethiopian Fashion" data-am="የወንዶች ኢትዮጵያዊ ፋሽን">Men's Ethiopian Fashion</span></h1>
+            <p data-en="Discover authentic Ethiopian traditional clothing for men, crafted with cultural pride and modern elegance" data-am="በባህላዊ ኩራት እና ዘመናዊ ውበት የተሰሩ ትክክለኛ የወንዶች ኢትዮጵያዊ ባህላዊ ልብሶችን ያግኙ">Discover authentic Ethiopian traditional clothing for men, crafted with cultural pride and modern elegance</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-section">
+                <h3 data-en="Filter Products" data-am="ምርቶችን ያጣሩ">Filter Products</h3>
+                <div class="filter-options">
+                    <select id="styleFilter">
+                        <option value="all" data-en="All Styles" data-am="ሁሉም ዘይቤዎች">All Styles</option>
+                        <option value="traditional" data-en="Traditional" data-am="ባህላዊ">Traditional</option>
+                        <option value="modern" data-en="Modern" data-am="ዘመናዊ">Modern</option>
+                        <option value="formal" data-en="Formal" data-am="መደበኛ">Formal</option>
+                        <option value="casual" data-en="Casual" data-am="መደበኛ ያልሆነ">Casual</option>
+                    </select>
+                    <select id="occasionFilter">
+                        <option value="all" data-en="All Occasions" data-am="ሁሉም አጋጣሚዎች">All Occasions</option>
+                        <option value="wedding" data-en="Wedding" data-am="ሰርግ">Wedding</option>
+                        <option value="holiday" data-en="Holiday" data-am="በዓል">Holiday</option>
+                        <option value="business" data-en="Business" data-am="ንግድ">Business</option>
+                        <option value="cultural" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all" data-en="All Prices" data-am="ሁሉም ዋጋዎች">All Prices</option>
+                        <option value="0-2000" data-en="Under 2,000 ETB" data-am="ከ2,000 ብር በታች">Under 2,000 ETB</option>
+                        <option value="2000-5000" data-en="2,000 - 5,000 ETB" data-am="2,000 - 5,000 ብር">2,000 - 5,000 ETB</option>
+                        <option value="5000-10000" data-en="5,000 - 10,000 ETB" data-am="5,000 - 10,000 ብር">5,000 - 10,000 ETB</option>
+                        <option value="10000+" data-en="Above 10,000 ETB" data-am="ከ10,000 ብር በላይ">Above 10,000 ETB</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Traditional Habesha Suit -->
+            <div class="product-card" data-style="traditional" data-occasion="wedding cultural" data-price="8500">
+                <div class="product-image">
+                    <div class="placeholder-image traditional-suit-image">
+                        <i class="fas fa-user-tie"></i>
+                        <span data-en="Traditional Habesha Suit" data-am="ባህላዊ ሀበሻ ሱት">Traditional Habesha Suit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Traditional Habesha Suit" data-am="ባህላዊ ሀበሻ ሱት">Traditional Habesha Suit</h3>
+                    <p data-en="Elegant traditional Ethiopian suit with intricate embroidery, perfect for weddings and cultural ceremonies" data-am="ለሰርግ እና ባህላዊ ሥነ ሥርዓቶች ተስማሚ የሆነ ውብ ባህላዊ የኢትዮጵያ ሱት">Elegant traditional Ethiopian suit with intricate embroidery, perfect for weddings and cultural ceremonies</p>
+                    <div class="product-price">8,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(24 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Ethiopian Shirt -->
+            <div class="product-card" data-style="modern" data-occasion="business casual" data-price="3200">
+                <div class="product-image">
+                    <div class="placeholder-image modern-ethiopian-image">
+                        <i class="fas fa-tshirt"></i>
+                        <span data-en="Modern Ethiopian Shirt" data-am="ዘመናዊ የኢትዮጵያ ሸሚዝ">Modern Ethiopian Shirt</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Modern Ethiopian Shirt" data-am="ዘመናዊ የኢትዮጵያ ሸሚዝ">Modern Ethiopian Shirt</h3>
+                    <p data-en="Contemporary design with traditional Ethiopian patterns, ideal for business and casual wear" data-am="ለንግድ እና መደበኛ ያልሆነ አለባበስ ተስማሚ የሆነ ዘመናዊ ዲዛይን ከባህላዊ የኢትዮጵያ ንድፎች ጋር">Contemporary design with traditional Ethiopian patterns, ideal for business and casual wear</p>
+                    <div class="product-price">3,200 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(18 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cultural Ceremony Outfit -->
+            <div class="product-card" data-style="traditional" data-occasion="cultural holiday" data-price="6800">
+                <div class="product-image">
+                    <div class="placeholder-image men-category">
+                        <i class="fas fa-crown"></i>
+                        <span data-en="Cultural Ceremony Outfit" data-am="ባህላዊ ሥነ ሥርዓት ልብስ">Cultural Ceremony Outfit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Cultural Ceremony Outfit" data-am="ባህላዊ ሥነ ሥርዓት ልብስ">Cultural Ceremony Outfit</h3>
+                    <p data-en="Traditional Ethiopian ceremonial attire for Timkat, Meskel, and other cultural celebrations" data-am="ለጥምቀት፣ መስቀል እና ሌሎች ባህላዊ በዓላት ባህላዊ የኢትዮጵያ ሥነ ሥርዓት ልብስ">Traditional Ethiopian ceremonial attire for Timkat, Meskel, and other cultural celebrations</p>
+                    <div class="product-price">6,800 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(31 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Business Formal Suit -->
+            <div class="product-card" data-style="formal modern" data-occasion="business" data-price="12000">
+                <div class="product-image">
+                    <div class="placeholder-image men-category">
+                        <i class="fas fa-briefcase"></i>
+                        <span data-en="Ethiopian Business Suit" data-am="የኢትዮጵያ ንግድ ሱት">Ethiopian Business Suit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Ethiopian Business Suit" data-am="የኢትዮጵያ ንግድ ሱት">Ethiopian Business Suit</h3>
+                    <p data-en="Professional business suit with subtle Ethiopian design elements, perfect for corporate settings" data-am="ለኮርፖሬት አካባቢዎች ተስማሚ የሆነ ከስውር የኢትዮጵያ ዲዛይን ንጥረ ነገሮች ጋር ሙያዊ የንግድ ሱት">Professional business suit with subtle Ethiopian design elements, perfect for corporate settings</p>
+                    <div class="product-price">12,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(15 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Casual Ethiopian Wear -->
+            <div class="product-card" data-style="casual modern" data-occasion="casual" data-price="2800">
+                <div class="product-image">
+                    <div class="placeholder-image men-category">
+                        <i class="fas fa-tshirt"></i>
+                        <span data-en="Casual Ethiopian Wear" data-am="መደበኛ ያልሆነ የኢትዮጵያ ልብስ">Casual Ethiopian Wear</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Casual Ethiopian Wear" data-am="መደበኛ ያልሆነ የኢትዮጵያ ልብስ">Casual Ethiopian Wear</h3>
+                    <p data-en="Comfortable everyday wear with traditional Ethiopian motifs, perfect for casual outings" data-am="ለመደበኛ ያልሆኑ ጉዞዎች ተስማሚ የሆነ ከባህላዊ የኢትዮጵያ ንድፎች ጋር ምቹ የዕለት ተዕለት ልብስ">Comfortable everyday wear with traditional Ethiopian motifs, perfect for casual outings</p>
+                    <div class="product-price">2,800 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(22 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Traditional Gabi -->
+            <div class="product-card" data-style="traditional" data-occasion="cultural holiday" data-price="4500">
+                <div class="product-image">
+                    <div class="placeholder-image men-category">
+                        <i class="fas fa-user-tie"></i>
+                        <span data-en="Traditional Gabi" data-am="ባህላዊ ጋቢ">Traditional Gabi</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Traditional Gabi" data-am="ባህላዊ ጋቢ">Traditional Gabi</h3>
+                    <p data-en="Authentic Ethiopian traditional wrap, handwoven with cultural patterns and designs" data-am="በባህላዊ ንድፎች እና ዲዛይኖች በእጅ የተሸመነ ትክክለኛ የኢትዮጵያ ባህላዊ መጠቅለያ">Authentic Ethiopian traditional wrap, handwoven with cultural patterns and designs</p>
+                    <div class="product-price">4,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(28 reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="category-cta">
+            <h2 data-en="Can't Find What You're Looking For?" data-am="የሚፈልጉትን ማግኘት አልቻሉም?">Can't Find What You're Looking For?</h2>
+            <p data-en="Our expert tailors can create custom Ethiopian men's clothing tailored to your exact specifications and cultural preferences." data-am="የእኛ ባለሙያ ሰፊዎች በእርስዎ ትክክለኛ ዝርዝሮች እና ባህላዊ ምርጫዎች መሰረት ብጁ የኢትዮጵያ የወንዶች ልብሶችን መፍጠር ይችላሉ።">Our expert tailors can create custom Ethiopian men's clothing tailored to your exact specifications and cultural preferences.</p>
+            <a href="custom-design.html" class="btn-primary" data-en="Start Custom Design" data-am="ብጁ ዲዛይን ጀምር">Start Custom Design</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/product-actions.js"></script>
+</body>
+</html>

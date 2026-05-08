@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback - Elite Custom Tailoring</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="feedback-page">
+        <div class="feedback-header">
+            <h1><i class="fas fa-comments"></i> Customer Feedback</h1>
+            <p>Share your experience and help us improve our services</p>
+        </div>
+        
+        <div class="feedback-content">
+            <div class="feedback-form-section">
+                <div class="form-card">
+                    <h2>Leave Your Feedback</h2>
+                    <form id="feedbackForm" class="feedback-form">
+                        <div class="form-group">
+                            <label for="customerName">Your Name</label>
+                            <input type="text" id="customerName" name="customerName" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="customerEmail">Email Address</label>
+                            <input type="email" id="customerEmail" name="customerEmail" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="orderNumber">Order Number (Optional)</label>
+                            <input type="text" id="orderNumber" name="orderNumber" placeholder="e.g., ORD-2024-001">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackType">Feedback Type</label>
+                            <select id="feedbackType" name="feedbackType" required>
+                                <option value="">Select feedback type</option>
+                                <option value="compliment">Compliment</option>
+                                <option value="suggestion">Suggestion</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="question">Question</option>
+                                <option value="testimonial">Testimonial</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Overall Rating</label>
+                            <div class="rating-input">
+                                <input type="radio" id="star5" name="rating" value="5">
+                                <label for="star5"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star4" name="rating" value="4">
+                                <label for="star4"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star3" name="rating" value="3">
+                                <label for="star3"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star2" name="rating" value="2">
+                                <label for="star2"><i class="fas fa-star"></i></label>
+                                <input type="radio" id="star1" name="rating" value="1">
+                                <label for="star1"><i class="fas fa-star"></i></label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Rate Our Services</label>
+                            <div class="service-ratings">
+                                <div class="service-rating">
+                                    <span>Quality of Tailoring</span>
+                                    <div class="rating-stars" data-service="quality">
+                                        <i class="fas fa-star" data-rating="1"></i>
+                                        <i class="fas fa-star" data-rating="2"></i>
+                                        <i class="fas fa-star" data-rating="3"></i>
+                                        <i class="fas fa-star" data-rating="4"></i>
+                                        <i class="fas fa-star" data-rating="5"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="service-rating">
+                                    <span>Customer Service</span>
+                                    <div class="rating-stars" data-service="service">
+                                        <i class="fas fa-star" data-rating="1"></i>
+                                        <i class="fas fa-star" data-rating="2"></i>
+                                        <i class="fas fa-star" data-rating="3"></i>
+                                        <i class="fas fa-star" data-rating="4"></i>
+                                        <i class="fas fa-star" data-rating="5"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="service-rating">
+                                    <span>Delivery Time</span>
+                                    <div class="rating-stars" data-service="delivery">
+                                        <i class="fas fa-star" data-rating="1"></i>
+                                        <i class="fas fa-star" data-rating="2"></i>
+                                        <i class="fas fa-star" data-rating="3"></i>
+                                        <i class="fas fa-star" data-rating="4"></i>
+                                        <i class="fas fa-star" data-rating="5"></i>
+                                    </div>
+                                </div>
+                                
+                                <div class="service-rating">
+                                    <span>Value for Money</span>
+                                    <div class="rating-stars" data-service="value">
+                                        <i class="fas fa-star" data-rating="1"></i>
+                                        <i class="fas fa-star" data-rating="2"></i>
+                                        <i class="fas fa-star" data-rating="3"></i>
+                                        <i class="fas fa-star" data-rating="4"></i>
+                                        <i class="fas fa-star" data-rating="5"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackMessage">Your Feedback</label>
+                            <textarea id="feedbackMessage" name="feedbackMessage" rows="6" placeholder="Please share your detailed feedback, suggestions, or experience with us..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="improvements">What can we improve?</label>
+                            <textarea id="improvements" name="improvements" rows="3" placeholder="Any specific areas where we can enhance our service..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="allowPublish" name="allowPublish">
+                                <span class="checkmark"></span>
+                                I allow Elite Tailoring to publish this feedback as a testimonial (name will be kept anonymous)
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="followUp" name="followUp">
+                                <span class="checkmark"></span>
+                                I would like a follow-up response from your team
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary full-width">Submit Feedback</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="testimonials-section">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Absolutely exceptional service! The attention to detail in my wedding dress was beyond my expectations. Every stitch was perfect, and the fit was flawless."</p>
+                        <div class="testimonial-author">
+                            <strong>Sarah M.</strong>
+                            <span>Wedding Dress Customer</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Professional service from start to finish. My business suits fit perfectly and the quality is outstanding. I've received so many compliments!"</p>
+                        <div class="testimonial-author">
+                            <strong>Michael R.</strong>
+                            <span>Business Suit Customer</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The custom design process was so easy and fun. The team really listened to my vision and created something even better than I imagined."</p>
+                        <div class="testimonial-author">
+                            <strong>Emma L.</strong>
+                            <span>Custom Design Customer</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Fast delivery and excellent customer service. When I needed a minor alteration, they handled it quickly and professionally."</p>
+                        <div class="testimonial-author">
+                            <strong>David K.</strong>
+                            <span>Formal Wear Customer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="feedback-stats">
+                    <h3>Customer Satisfaction Statistics</h3>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">4.9/5</div>
+                            <div class="stat-label">Average Rating</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">98%</div>
+                            <div class="stat-label">Customer Satisfaction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1,247</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24hrs</div>
+                            <div class="stat-label">Response Time</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/feedback.js"></script>
+</body>
+</html>

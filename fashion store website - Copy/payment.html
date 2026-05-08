@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment - Elite Custom Tailoring</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="payment-container">
+        <div class="payment-header">
+            <h1><i class="fas fa-credit-card"></i> Secure Payment</h1>
+            <p>Complete your order with our secure payment system</p>
+        </div>
+        
+        <div class="payment-content">
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div class="order-items" id="orderItems">
+                    <!-- Order items will be populated here -->
+                </div>
+                
+                <div class="order-totals">
+                    <div class="total-line">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="total-line">
+                        <span>Tax:</span>
+                        <span id="tax">$0.00</span>
+                    </div>
+                    <div class="total-line">
+                        <span>Shipping:</span>
+                        <span id="shipping">$0.00</span>
+                    </div>
+                    <div class="total-line total">
+                        <span>Total:</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                </div>
+                
+                <div class="payment-security">
+                    <div class="security-badges">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>256-bit SSL Encryption</span>
+                    </div>
+                    <div class="accepted-cards">
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-amex"></i>
+                        <i class="fab fa-cc-discover"></i>
+                        <i class="fab fa-paypal"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="payment-form">
+                <form id="paymentForm">
+                    <div class="payment-methods">
+                        <h3>Payment Method</h3>
+                        <div class="method-options">
+                            <label class="method-option">
+                                <input type="radio" name="paymentMethod" value="card" checked>
+                                <div class="option-content">
+                                    <i class="fas fa-credit-card"></i>
+                                    <span>Credit/Debit Card</span>
+                                </div>
+                            </label>
+                            <label class="method-option">
+                                <input type="radio" name="paymentMethod" value="paypal">
+                                <div class="option-content">
+                                    <i class="fab fa-paypal"></i>
+                                    <span>PayPal</span>
+                                </div>
+                            </label>
+                            <label class="method-option">
+                                <input type="radio" name="paymentMethod" value="installment">
+                                <div class="option-content">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Installment Plan</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="card-details" id="cardDetails">
+                        <h3>Card Information</h3>
+                        <div class="form-group">
+                            <label for="cardNumber">Card Number</label>
+                            <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiryDate">Expiry Date</label>
+                                <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cardName">Name on Card</label>
+                            <input type="text" id="cardName" name="cardName" placeholder="John Doe" required>
+                        </div>
+                    </div>
+                    
+                    <div class="billing-address">
+                        <h3>Billing Address</h3>
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="sameAsShipping" name="sameAsShipping" checked>
+                                <span class="checkmark"></span>
+                                Same as shipping address
+                            </label>
+                        </div>
+                        
+                        <div class="address-fields" id="billingFields" style="display: none;">
+                            <div class="form-group">
+                                <label for="billingAddress">Street Address</label>
+                                <input type="text" id="billingAddress" name="billingAddress" placeholder="123 Main Street">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="billingCity">City</label>
+                                    <input type="text" id="billingCity" name="billingCity" placeholder="New York">
+                                </div>
+                                <div class="form-group">
+                                    <label for="billingState">State</label>
+                                    <select id="billingState" name="billingState">
+                                        <option value="">Select State</option>
+                                        <option value="AL">Alabama</option>
+                                        <option value="CA">California</option>
+                                        <option value="FL">Florida</option>
+                                        <option value="NY">New York</option>
+                                        <option value="TX">Texas</option>
+                                        <!-- Add more states -->
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="billingZip">ZIP Code</label>
+                                    <input type="text" id="billingZip" name="billingZip" placeholder="12345">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="installment-options" id="installmentOptions" style="display: none;">
+                        <h3>Installment Plan</h3>
+                        <div class="installment-plans">
+                            <label class="plan-option">
+                                <input type="radio" name="installmentPlan" value="3months">
+                                <div class="plan-details">
+                                    <h4>3 Months</h4>
+                                    <p>3 payments of <span class="amount">$0.00</span></p>
+                                    <small>0% interest</small>
+                                </div>
+                            </label>
+                            <label class="plan-option">
+                                <input type="radio" name="installmentPlan" value="6months">
+                                <div class="plan-details">
+                                    <h4>6 Months</h4>
+                                    <p>6 payments of <span class="amount">$0.00</span></p>
+                                    <small>2% interest</small>
+                                </div>
+                            </label>
+                            <label class="plan-option">
+                                <input type="radio" name="installmentPlan" value="12months">
+                                <div class="plan-details">
+                                    <h4>12 Months</h4>
+                                    <p>12 payments of <span class="amount">$0.00</span></p>
+                                    <small>5% interest</small>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="order-notes">
+                        <h3>Order Notes (Optional)</h3>
+                        <div class="form-group">
+                            <textarea id="orderNotes" name="orderNotes" rows="3" placeholder="Any special instructions for your order..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-terms">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="paymentTerms" name="paymentTerms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="payment-terms.html">Payment Terms</a> and <a href="refund-policy.html">Refund Policy</a>
+                        </label>
+                    </div>
+                    
+                    <div class="payment-actions">
+                        <button type="button" class="btn-secondary" onclick="history.back()">Back to Cart</button>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-lock"></i> Complete Payment
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/payment.js"></script>
+</body>
+</html>

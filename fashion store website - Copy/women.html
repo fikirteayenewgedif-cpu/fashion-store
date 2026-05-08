@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Ethiopian Fashion - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="meqenet-store-background">
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Women's Category Page -->
+    <div class="category-page">
+        <div class="category-header">
+            <h1><i class="fas fa-female"></i> <span data-en="Women's Ethiopian Fashion" data-am="የሴቶች ኢትዮጵያዊ ፋሽን">Women's Ethiopian Fashion</span></h1>
+            <p data-en="Elegant Ethiopian traditional clothing for women, crafted with cultural pride and modern sophistication" data-am="በባህላዊ ኩራት እና ዘመናዊ ውበት የተሰሩ ለሴቶች ውብ የኢትዮጵያ ባህላዊ ልብሶች">Elegant Ethiopian traditional clothing for women, crafted with cultural pride and modern sophistication</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-section">
+                <h3 data-en="Filter Products" data-am="ምርቶችን ያጣሩ">Filter Products</h3>
+                <div class="filter-options">
+                    <select id="styleFilter">
+                        <option value="all" data-en="All Styles" data-am="ሁሉም ዘይቤዎች">All Styles</option>
+                        <option value="habesha-kemis" data-en="Habesha Kemis" data-am="ሀበሻ ቀሚስ">Habesha Kemis</option>
+                        <option value="modern-dress" data-en="Modern Dress" data-am="ዘመናዊ ቀሚስ">Modern Dress</option>
+                        <option value="cultural-outfit" data-en="Cultural Outfit" data-am="ባህላዊ ልብስ">Cultural Outfit</option>
+                        <option value="wedding-dress" data-en="Wedding Dress" data-am="የሰርግ ቀሚስ">Wedding Dress</option>
+                        <option value="holiday-dress" data-en="Holiday Dress" data-am="የበዓል ቀሚስ">Holiday Dress</option>
+                    </select>
+                    <select id="occasionFilter">
+                        <option value="all" data-en="All Occasions" data-am="ሁሉም አጋጣሚዎች">All Occasions</option>
+                        <option value="wedding" data-en="Wedding" data-am="ሰርግ">Wedding</option>
+                        <option value="timkat" data-en="Timkat" data-am="ጥምቀት">Timkat</option>
+                        <option value="meskel" data-en="Meskel" data-am="መስቀል">Meskel</option>
+                        <option value="enkutatash" data-en="Enkutatash" data-am="እንቁጣጣሽ">Enkutatash</option>
+                        <option value="cultural" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</option>
+                        <option value="business" data-en="Business" data-am="ንግድ">Business</option>
+                        <option value="casual" data-en="Casual" data-am="መደበኛ ያልሆነ">Casual</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all" data-en="All Prices" data-am="ሁሉም ዋጋዎች">All Prices</option>
+                        <option value="0-5000" data-en="Under 5,000 ETB" data-am="ከ5,000 ብር በታች">Under 5,000 ETB</option>
+                        <option value="5000-15000" data-en="5,000 - 15,000 ETB" data-am="5,000 - 15,000 ብር">5,000 - 15,000 ETB</option>
+                        <option value="15000-30000" data-en="15,000 - 30,000 ETB" data-am="15,000 - 30,000 ብr">15,000 - 30,000 ETB</option>
+                        <option value="30000+" data-en="Above 30,000 ETB" data-am="ከ30,000 ብር በላይ">Above 30,000 ETB</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid image-only">
+            <!-- Traditional White Habesha Kemis -->
+            <div class="product-card" data-style="habesha-kemis" data-occasion="cultural timkat" data-price="12000">
+                <div class="product-image">
+                    <div class="placeholder-image habesha-kemis-image">
+                        <i class="fas fa-female"></i>
+                        <span data-en="Traditional White Habesha Kemis" data-am="ባህላዊ ነጭ ሀበሻ ቀሚስ">Traditional White Habesha Kemis</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Traditional White Habesha Kemis" data-am="ባህላዊ ነጭ ሀበሻ ቀሚስ">Traditional White Habesha Kemis</h3>
+                    <p data-en="Elegant white traditional dress with intricate Ethiopian embroidery, perfect for Timkat and cultural ceremonies" data-am="ለጥምቀት እና ባህላዊ ሥነ ሥርዓቶች ተስማሚ የሆነ ውብ የኢትዮጵያ ጥልፍ ያለው ውብ ነጭ ባህላዊ ቀሚስ">Elegant white traditional dress with intricate Ethiopian embroidery, perfect for Timkat and cultural ceremonies</p>
+                    <div class="product-price">12,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(42 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Purple Butterfly Habesha Kemis (like the image you shared) -->
+            <div class="product-card" data-style="habesha-kemis" data-occasion="wedding cultural" data-price="25000">
+                <div class="product-image">
+                    <div class="placeholder-image habesha-kemis-image">
+                        <i class="fas fa-crown"></i>
+                        <span data-en="Purple Butterfly Habesha Kemis" data-am="ወይንጠጃ ቢራቢሮ ሀበሻ ቀሚስ">Purple Butterfly Habesha Kemis</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Purple Butterfly Habesha Kemis" data-am="ወይንጠጃ ቢራቢሮ ሀበሻ ቀሚስ">Purple Butterfly Habesha Kemis</h3>
+                    <p data-en="Stunning white dress with purple butterfly embroidery and traditional Ethiopian cross patterns, perfect for special occasions" data-am="ለልዩ አጋጣሚዎች ተስማሚ የሆነ ከወይንጠጃ ቢራቢሮ ጥልፍ እና ባህላዊ የኢትዮጵያ መስቀል ንድፎች ጋር አስደናቂ ነጭ ቀሚስ">Stunning white dress with purple butterfly embroidery and traditional Ethiopian cross patterns, perfect for special occasions</p>
+                    <div class="product-price">25,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(38 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modern Ethiopian Fusion Dress -->
+            <div class="product-card" data-style="modern-dress" data-occasion="business casual" data-price="8500">
+                <div class="product-image">
+                    <div class="placeholder-image modern-ethiopian-image">
+                        <i class="fas fa-dress"></i>
+                        <span data-en="Modern Ethiopian Fusion Dress" data-am="ዘመናዊ የኢትዮጵያ ድብልቅ ቀሚስ">Modern Ethiopian Fusion Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Modern Ethiopian Fusion Dress" data-am="ዘመናዊ የኢትዮጵያ ድብልቅ ቀሚስ">Modern Ethiopian Fusion Dress</h3>
+                    <p data-en="Contemporary dress design incorporating traditional Ethiopian elements, perfect for business and social events" data-am="ለንግድ እና ማህበራዊ ዝግጅቶች ተስማሚ የሆነ ባህላዊ የኢትዮጵያ ንጥረ ነገሮችን የሚያካትት ዘመናዊ የቀሚስ ዲዛይን">Contemporary dress design incorporating traditional Ethiopian elements, perfect for business and social events</p>
+                    <div class="product-price">8,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(29 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Meskel Festival Dress -->
+            <div class="product-card" data-style="holiday-dress" data-occasion="meskel cultural" data-price="15000">
+                <div class="product-image">
+                    <div class="placeholder-image holiday-outfit-image">
+                        <i class="fas fa-cross"></i>
+                        <span data-en="Meskel Festival Dress" data-am="የመስቀል በዓል ቀሚስ">Meskel Festival Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Meskel Festival Dress" data-am="የመስቀል በዓል ቀሚስ">Meskel Festival Dress</h3>
+                    <p data-en="Traditional dress for Meskel celebration with golden cross embroidery and festive colors" data-am="ከወርቃማ መስቀል ጥልፍ እና የበዓል ቀለሞች ጋር ለመስቀል በዓል ባህላዊ ቀሚስ">Traditional dress for Meskel celebration with golden cross embroidery and festive colors</p>
+                    <div class="product-price">15,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(35 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enkutatash New Year Dress -->
+            <div class="product-card" data-style="holiday-dress" data-occasion="enkutatash cultural" data-price="18000">
+                <div class="product-image">
+                    <div class="placeholder-image enkutatash-dress-image">
+                        <i class="fas fa-seedling"></i>
+                        <span data-en="Enkutatash New Year Dress" data-am="የእንቁጣጣሽ አዲስ ዓመት ቀሚስ">Enkutatash New Year Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Enkutatash New Year Dress" data-am="የእንቁጣጣሽ አዲስ ዓመት ቀሚስ">Enkutatash New Year Dress</h3>
+                    <p data-en="Vibrant dress for Ethiopian New Year with floral patterns symbolizing new beginnings and prosperity" data-am="አዲስ ጅምሮችን እና ብልጽግናን የሚያመለክቱ የአበባ ንድፎች ያሉት ለኢትዮጵያ አዲስ ዓመት ደማቅ ቀሚስ">Vibrant dress for Ethiopian New Year with floral patterns symbolizing new beginnings and prosperity</p>
+                    <div class="product-price">18,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(31 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coffee Ceremony Hostess Dress -->
+            <div class="product-card" data-style="cultural-outfit" data-occasion="cultural casual" data-price="9500">
+                <div class="product-image">
+                    <div class="placeholder-image coffee-ceremony-dress-image">
+                        <i class="fas fa-coffee"></i>
+                        <span data-en="Coffee Ceremony Hostess Dress" data-am="የቡና ሥነ ሥርዓት አስተናጋጅ ቀሚስ">Coffee Ceremony Hostess Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Coffee Ceremony Hostess Dress" data-am="የቡና ሥነ ሥርዓት አስተናጋጅ ቀሚስ">Coffee Ceremony Hostess Dress</h3>
+                    <p data-en="Elegant dress for hosting Ethiopian coffee ceremonies with earth-tone colors and coffee bean motifs" data-am="የምድር ቀለሞች እና የቡና ፍሬ ንድፎች ያሉት ለኢትዮጵያ የቡና ሥነ ሥርዓት አስተናጋጅነት ውብ ቀሚስ">Elegant dress for hosting Ethiopian coffee ceremonies with earth-tone colors and coffee bean motifs</p>
+                    <div class="product-price">9,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(27 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Luxury Wedding Habesha Kemis -->
+            <div class="product-card" data-style="wedding-dress" data-occasion="wedding" data-price="45000">
+                <div class="product-image">
+                    <div class="placeholder-image wedding-dress-image">
+                        <i class="fas fa-heart"></i>
+                        <span data-en="Luxury Wedding Habesha Kemis" data-am="የቅንጦት ሰርግ ሀበሻ ቀሚስ">Luxury Wedding Habesha Kemis</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Luxury Wedding Habesha Kemis" data-am="የቅንጦት ሰርግ ሀበሻ ቀሚስ">Luxury Wedding Habesha Kemis</h3>
+                    <p data-en="Exquisite bridal dress with gold thread embroidery, precious stone details, and traditional Ethiopian wedding symbols" data-am="በወርቅ ክር ጥልፍ፣ በውድ ድንጋይ ዝርዝሮች እና ባህላዊ የኢትዮጵያ ሰርግ ምልክቶች ያለው ውብ የሙሽሪት ቀሚስ">Exquisite bridal dress with gold thread embroidery, precious stone details, and traditional Ethiopian wedding symbols</p>
+                    <div class="product-price">45,000 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(18 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cultural Dance Performance Dress -->
+            <div class="product-card" data-style="cultural-outfit" data-occasion="cultural" data-price="13500">
+                <div class="product-image">
+                    <div class="placeholder-image dance-performer-image">
+                        <i class="fas fa-music"></i>
+                        <span data-en="Cultural Dance Performance Dress" data-am="የባህላዊ ዳንስ አፈጻጸም ቀሚስ">Cultural Dance Performance Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Cultural Dance Performance Dress" data-am="የባህላዊ ዳንስ አፈጻጸም ቀሚስ">Cultural Dance Performance Dress</h3>
+                    <p data-en="Vibrant performance dress for Ethiopian traditional dances with movement-friendly design and authentic cultural patterns" data-am="ለእንቅስቃሴ ተስማሚ ዲዛይን እና ትክክለኛ ባህላዊ ንድፎች ያሉት ለኢትዮጵያ ባህላዊ ዳንሶች ደማቅ የአፈጻጸም ቀሚስ">Vibrant performance dress for Ethiopian traditional dances with movement-friendly design and authentic cultural patterns</p>
+                    <div class="product-price">13,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(24 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Casual Ethiopian Blouse -->
+            <div class="product-card" data-style="modern-dress" data-occasion="casual business" data-price="4500">
+                <div class="product-image">
+                    <div class="placeholder-image modern-ethiopian-image">
+                        <i class="fas fa-tshirt"></i>
+                        <span data-en="Casual Ethiopian Blouse" data-am="መደበኛ ያልሆነ የኢትዮጵያ ሸሚዝ">Casual Ethiopian Blouse</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Casual Ethiopian Blouse" data-am="መደበኛ ያልሆነ የኢትዮጵያ ሸሚዝ">Casual Ethiopian Blouse</h3>
+                    <p data-en="Comfortable everyday blouse with subtle Ethiopian motifs, perfect for work and casual outings" data-am="ለስራ እና መደበኛ ያልሆኑ ጉዞዎች ተስማሚ የሆነ ከስውር የኢትዮጵያ ንድፎች ጋር ምቹ የዕለት ተዕለት ሸሚዝ">Comfortable everyday blouse with subtle Ethiopian motifs, perfect for work and casual outings</p>
+                    <div class="product-price">4,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(33 reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="category-cta">
+            <h2 data-en="Can't Find Your Perfect Ethiopian Dress?" data-am="ፍጹም የኢትዮጵያ ቀሚስዎን ማግኘት አልቻሉም?">Can't Find Your Perfect Ethiopian Dress?</h2>
+            <p data-en="Our expert tailors can create custom Ethiopian women's clothing tailored to your exact specifications, cultural preferences, and personal style." data-am="የእኛ ባለሙያ ሰፊዎች በእርስዎ ትክክለኛ ዝርዝሮች፣ ባህላዊ ምርጫዎች እና የግል ዘይቤ መሰረት ብጁ የኢትዮጵያ የሴቶች ልብሶችን መፍጠር ይችላሉ።">Our expert tailors can create custom Ethiopian women's clothing tailored to your exact specifications, cultural preferences, and personal style.</p>
+            <div class="hero-buttons">
+                <a href="custom-design.html" class="btn-primary" data-en="Start Custom Design" data-am="ብጁ ዲዛይን ጀምር">Start Custom Design</a>
+                <a href="measurements.html" class="btn-secondary" data-en="Save Measurements" data-am="መለኪያ አስቀምጥ">Save Measurements</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/product-actions.js"></script>
+</body>
+</html>
+                        <button class="btn-quick-view">Quick View</button>
+                        <button class="btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Luxury Silk Blouse</h3>
+                    <p>Versatile silk blouse for work or leisure</p>
+                    <div class="product-price">Starting at $280</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(31 reviews)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card" data-occasion="wedding" data-style="dresses" data-price="800+">
+                <div class="product-image">
+                    <img src="images/women-cocktail-dress.jpg" alt="Cocktail Dress">
+                    <div class="product-overlay">
+                        <button class="btn-quick-view">Quick View</button>
+                        <button class="btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Designer Cocktail Dress</h3>
+                    <p>Chic midi dress perfect for cocktail parties</p>
+                    <div class="product-price">Starting at $520</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(15 reviews)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card" data-occasion="formal" data-style="jackets" data-price="300-500">
+                <div class="product-image">
+                    <img src="images/women-blazer.jpg" alt="Tailored Blazer">
+                    <div class="product-overlay">
+                        <button class="btn-quick-view">Quick View</button>
+                        <button class="btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>Classic Tailored Blazer</h3>
+                    <p>Timeless blazer that complements any outfit</p>
+                    <div class="product-price">Starting at $420</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(27 reviews)</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="product-card" data-occasion="casual" data-style="skirts" data-price="100-300">
+                <div class="product-image">
+                    <img src="images/women-pencil-skirt.jpg" alt="Pencil Skirt">
+                    <div class="product-overlay">
+                        <button class="btn-quick-view">Quick View</button>
+                        <button class="btn-customize">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>High-Waisted Pencil Skirt</h3>
+                    <p>Flattering pencil skirt for professional settings</p>
+                    <div class="product-price">Starting at $180</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(42 reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="category-cta">
+            <h2>Don't see what you're looking for?</h2>
+            <p>Our designers can create any garment you envision</p>
+            <a href="custom-design.html" class="btn-primary">Request Custom Design</a>
+        </div>
+    </div>
+    
+    <script src="js/category.js"></script>
+</body>
+</html>

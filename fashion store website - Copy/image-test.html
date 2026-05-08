@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meqenet - Image Test Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .test-image {
+            width: 200px;
+            height: 150px;
+            border: 2px solid #ddd;
+            margin: 10px;
+            display: inline-block;
+            background-size: cover;
+            background-position: center;
+            background-color: #f0f0f0;
+            position: relative;
+        }
+        .test-image::after {
+            content: attr(data-name);
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 5px;
+            font-size: 12px;
+            text-align: center;
+        }
+        .missing {
+            border-color: #e74c3c;
+            background-color: #fdf2f2;
+        }
+        .missing::before {
+            content: "❌ Missing";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .loaded {
+            border-color: #27ae60;
+        }
+        .loaded::before {
+            content: "✅ Loaded";
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #27ae60;
+            color: white;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+        }
+        h1 {
+            color: #0F3D2E;
+            text-align: center;
+        }
+        h2 {
+            color: #D4AF37;
+            border-bottom: 2px solid #D4AF37;
+            padding-bottom: 5px;
+        }
+        .instructions {
+            background: #e8f5e8;
+            padding: 15px;
+            border-left: 4px solid #27ae60;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🧪 Meqenet Image Test Page</h1>
+    
+    <div class="instructions">
+        <h3>Instructions:</h3>
+        <ol>
+            <li>Add your images to the folders as specified in IMAGE_GUIDE.md</li>
+            <li>Refresh this page to test if images are loading</li>
+            <li>Green border = Image loaded successfully ✅</li>
+            <li>Red border = Image missing ❌</li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>Hero Background</h2>
+        <div class="test-image" data-name="hero-background.jpg" style="background-image: url('images/hero/hero-background.jpg'); width: 400px; height: 200px;"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Category Images</h2>
+        <div class="test-image" data-name="women-category.jpg" style="background-image: url('images/categories/women-category.jpg');"></div>
+        <div class="test-image" data-name="men-category.jpg" style="background-image: url('images/categories/men-category.jpg');"></div>
+        <div class="test-image" data-name="children-category.jpg" style="background-image: url('images/categories/children-category.jpg');"></div>
+        <div class="test-image" data-name="jewelry-category.jpg" style="background-image: url('images/categories/jewelry-category.jpg');"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Collection Images</h2>
+        <div class="test-image" data-name="wedding-collection.jpg" style="background-image: url('images/collections/wedding-collection.jpg');"></div>
+        <div class="test-image" data-name="holiday-collection.jpg" style="background-image: url('images/collections/holiday-collection.jpg');"></div>
+        <div class="test-image" data-name="cultural-collection.jpg" style="background-image: url('images/collections/cultural-collection.jpg');"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Women's Product Images</h2>
+        <div class="test-image" data-name="habesha-kemis-1.jpg" style="background-image: url('images/products/women/habesha-kemis-1.jpg');"></div>
+        <div class="test-image" data-name="habesha-kemis-2.jpg" style="background-image: url('images/products/women/habesha-kemis-2.jpg');"></div>
+        <div class="test-image" data-name="wedding-dress-1.jpg" style="background-image: url('images/products/women/wedding-dress-1.jpg');"></div>
+        <div class="test-image" data-name="cultural-outfit-1.jpg" style="background-image: url('images/products/women/cultural-outfit-1.jpg');"></div>
+        <div class="test-image" data-name="holiday-dress-1.jpg" style="background-image: url('images/products/women/holiday-dress-1.jpg');"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Men's Product Images</h2>
+        <div class="test-image" data-name="traditional-suit-1.jpg" style="background-image: url('images/products/men/traditional-suit-1.jpg');"></div>
+        <div class="test-image" data-name="traditional-suit-2.jpg" style="background-image: url('images/products/men/traditional-suit-2.jpg');"></div>
+        <div class="test-image" data-name="modern-shirt-1.jpg" style="background-image: url('images/products/men/modern-shirt-1.jpg');"></div>
+        <div class="test-image" data-name="cultural-outfit-1.jpg" style="background-image: url('images/products/men/cultural-outfit-1.jpg');"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Children's Product Images</h2>
+        <div class="test-image" data-name="girls-kemis-1.jpg" style="background-image: url('images/products/children/girls-kemis-1.jpg');"></div>
+    </div>
+
+    <div class="test-section">
+        <h2>Jewelry Product Images</h2>
+        <div class="test-image" data-name="traditional-jewelry-1.jpg" style="background-image: url('images/products/jewelry/traditional-jewelry-1.jpg');"></div>
+    </div>
+
+    <script>
+        // Check if images are loaded and add appropriate classes
+        document.addEventListener('DOMContentLoaded', function() {
+            const testImages = document.querySelectorAll('.test-image');
+            
+            testImages.forEach(function(element) {
+                const bgImage = window.getComputedStyle(element).backgroundImage;
+                
+                if (bgImage && bgImage !== 'none') {
+                    // Create a temporary image to test if it loads
+                    const img = new Image();
+                    const url = bgImage.slice(4, -1).replace(/"/g, "");
+                    
+                    img.onload = function() {
+                        element.classList.add('loaded');
+                    };
+                    
+                    img.onerror = function() {
+                        element.classList.add('missing');
+                    };
+                    
+                    img.src = url;
+                } else {
+                    element.classList.add('missing');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

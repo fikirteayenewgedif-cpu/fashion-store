@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Children's Ethiopian Fashion - Meqenet መቀነት</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo/meqenet-logo.jpg" alt="MeQenet Fashion Logo" class="logo-image">
+                <h1><span data-en="Meqenet" data-am="መቀነት">Meqenet</span></h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html" data-en="Home" data-am="ቤት">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Categories" data-am="ምድቦች">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="women.html" data-en="Women" data-am="ሴቶች">Women</a>
+                            <a href="men.html" data-en="Men" data-am="ወንዶች">Men</a>
+                            <a href="children.html" data-en="Children" data-am="ልጆች">Children</a>
+                            <a href="jewelry.html" data-en="Jewelry" data-am="ጌጣጌጥ">Jewelry</a>
+                        </div>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#" class="dropbtn" data-en="Collections" data-am="ስብስቦች">Collections <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-content">
+                            <a href="wedding.html" data-en="Wedding" data-am="ሰርግ">Wedding</a>
+                            <a href="holiday.html" data-en="Holiday" data-am="በዓል">Holiday</a>
+                            <a href="cultural.html" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</a>
+                        </div>
+                    </li>
+                    <li><a href="trending.html" data-en="Trending Styles" data-am="ዘመናዊ ዘይቤዎች">Trending Styles</a></li>
+                    <li><a href="custom-design.html" data-en="Custom Design" data-am="ልዩ ዲዛይን">Custom Design</a></li>
+                    <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                    <li><a href="contact.html" data-en="Contact" data-am="ግንኙነት">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                <a href="login.html" class="btn-login" data-en="Login" data-am="ግባ">Login</a>
+                <a href="register.html" class="btn-register" data-en="Register" data-am="ተመዝገብ">Register</a>
+                <a href="cart.html" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Children's Category Page -->
+    <div class="category-page">
+        <div class="category-header">
+            <h1><i class="fas fa-child"></i> <span data-en="Children's Ethiopian Fashion" data-am="የልጆች ኢትዮጵያዊ ፋሽን">Children's Ethiopian Fashion</span></h1>
+            <p data-en="Adorable traditional Ethiopian outfits for children, perfect for special occasions and cultural celebrations" data-am="ለልዩ አጋጣሚዎች እና ባህላዊ በዓላት ተስማሚ የሆኑ ለልጆች የሚያምሩ ባህላዊ የኢትዮጵያ ልብሶች">Adorable traditional Ethiopian outfits for children, perfect for special occasions and cultural celebrations</p>
+        </div>
+
+        <!-- Filters -->
+        <div class="category-filters">
+            <div class="filter-section">
+                <h3 data-en="Filter Products" data-am="ምርቶችን ያጣሩ">Filter Products</h3>
+                <div class="filter-options">
+                    <select id="ageFilter">
+                        <option value="all" data-en="All Ages" data-am="ሁሉም እድሜዎች">All Ages</option>
+                        <option value="toddler" data-en="Toddler (1-3 years)" data-am="ትንሽ ልጅ (1-3 ዓመት)">Toddler (1-3 years)</option>
+                        <option value="preschool" data-en="Preschool (4-6 years)" data-am="ቅድመ ትምህርት (4-6 ዓመት)">Preschool (4-6 years)</option>
+                        <option value="school" data-en="School Age (7-12 years)" data-am="የትምህርት እድሜ (7-12 ዓመት)">School Age (7-12 years)</option>
+                        <option value="teen" data-en="Teen (13-17 years)" data-am="ወጣት (13-17 ዓመት)">Teen (13-17 years)</option>
+                    </select>
+                    <select id="genderFilter">
+                        <option value="all" data-en="All Genders" data-am="ሁሉም ጾታዎች">All Genders</option>
+                        <option value="boys" data-en="Boys" data-am="ወንድ ልጆች">Boys</option>
+                        <option value="girls" data-en="Girls" data-am="ሴት ልጆች">Girls</option>
+                        <option value="unisex" data-en="Unisex" data-am="ለሁለቱም ጾታዎች">Unisex</option>
+                    </select>
+                    <select id="occasionFilter">
+                        <option value="all" data-en="All Occasions" data-am="ሁሉም አጋጣሚዎች">All Occasions</option>
+                        <option value="holiday" data-en="Holiday" data-am="በዓል">Holiday</option>
+                        <option value="cultural" data-en="Cultural Events" data-am="ባህላዊ ዝግጅቶች">Cultural Events</option>
+                        <option value="wedding" data-en="Wedding" data-am="ሰርግ">Wedding</option>
+                        <option value="casual" data-en="Casual" data-am="መደበኛ ያልሆነ">Casual</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="all" data-en="All Prices" data-am="ሁሉም ዋጋዎች">All Prices</option>
+                        <option value="0-1000" data-en="Under 1,000 ETB" data-am="ከ1,000 ብር በታች">Under 1,000 ETB</option>
+                        <option value="1000-2500" data-en="1,000 - 2,500 ETB" data-am="1,000 - 2,500 ብር">1,000 - 2,500 ETB</option>
+                        <option value="2500-5000" data-en="2,500 - 5,000 ETB" data-am="2,500 - 5,000 ብር">2,500 - 5,000 ETB</option>
+                        <option value="5000+" data-en="Above 5,000 ETB" data-am="ከ5,000 ብር በላይ">Above 5,000 ETB</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Traditional Girls Habesha Kemis -->
+            <div class="product-card" data-age="preschool school" data-gender="girls" data-occasion="cultural holiday" data-price="3500">
+                <div class="product-image">
+                    <div class="placeholder-image children-traditional-image">
+                        <i class="fas fa-female"></i>
+                        <span data-en="Girls Traditional Kemis" data-am="የሴት ልጆች ባህላዊ ቀሚስ">Girls Traditional Kemis</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Girls Traditional Kemis" data-am="የሴት ልጆች ባህላዊ ቀሚስ">Girls Traditional Kemis</h3>
+                    <p data-en="Beautiful traditional Ethiopian dress for girls with colorful embroidery and cultural patterns" data-am="ከቀለማት ጥልፍ እና ባህላዊ ንድፎች ጋር ለሴት ልጆች ውብ ባህላዊ የኢትዮጵያ ቀሚስ">Beautiful traditional Ethiopian dress for girls with colorful embroidery and cultural patterns</p>
+                    <div class="product-price">3,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(19 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boys Traditional Outfit -->
+            <div class="product-card" data-age="school teen" data-gender="boys" data-occasion="cultural wedding" data-price="4200">
+                <div class="product-image">
+                    <div class="placeholder-image children-category">
+                        <i class="fas fa-male"></i>
+                        <span data-en="Boys Traditional Outfit" data-am="የወንድ ልጆች ባህላዊ ልብስ">Boys Traditional Outfit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Boys Traditional Outfit" data-am="የወንድ ልጆች ባህላዊ ልብስ">Boys Traditional Outfit</h3>
+                    <p data-en="Handsome traditional Ethiopian suit for boys, perfect for weddings and cultural ceremonies" data-am="ለሰርግ እና ባህላዊ ሥነ ሥርዓቶች ተስማሚ የሆነ ለወንድ ልጆች ቆንጆ ባህላዊ የኢትዮጵያ ሱት">Handsome traditional Ethiopian suit for boys, perfect for weddings and cultural ceremonies</p>
+                    <div class="product-price">4,200 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(16 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Toddler Holiday Outfit -->
+            <div class="product-card" data-age="toddler preschool" data-gender="unisex" data-occasion="holiday cultural" data-price="2800">
+                <div class="product-image">
+                    <div class="placeholder-image children-category">
+                        <i class="fas fa-baby"></i>
+                        <span data-en="Toddler Holiday Outfit" data-am="የትንሽ ልጅ በዓል ልብስ">Toddler Holiday Outfit</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Toddler Holiday Outfit" data-am="የትንሽ ልጅ በዓል ልብስ">Toddler Holiday Outfit</h3>
+                    <p data-en="Adorable Ethiopian holiday outfit for toddlers, comfortable and culturally authentic" data-am="ለትንሽ ልጆች ምቹ እና በባህል ትክክለኛ የሆነ የሚያምር የኢትዮጵያ በዓል ልብስ">Adorable Ethiopian holiday outfit for toddlers, comfortable and culturally authentic</p>
+                    <div class="product-price">2,800 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(23 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teen Girls Modern Ethiopian Dress -->
+            <div class="product-card" data-age="teen" data-gender="girls" data-occasion="casual cultural" data-price="3800">
+                <div class="product-image">
+                    <div class="placeholder-image children-category">
+                        <i class="fas fa-female"></i>
+                        <span data-en="Teen Modern Ethiopian Dress" data-am="የወጣት ሴቶች ዘመናዊ የኢትዮጵያ ቀሚስ">Teen Modern Ethiopian Dress</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Teen Modern Ethiopian Dress" data-am="የወጣት ሴቶች ዘመናዊ የኢትዮጵያ ቀሚስ">Teen Modern Ethiopian Dress</h3>
+                    <p data-en="Contemporary Ethiopian dress for teenage girls, blending traditional elements with modern style" data-am="ባህላዊ ንጥረ ነገሮችን ከዘመናዊ ዘይቤ ጋር የሚያዋህድ ለወጣት ሴቶች ዘመናዊ የኢትዮጵያ ቀሚስ">Contemporary Ethiopian dress for teenage girls, blending traditional elements with modern style</p>
+                    <div class="product-price">3,800 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(14 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cultural Ceremony Set -->
+            <div class="product-card" data-age="school teen" data-gender="unisex" data-occasion="cultural wedding" data-price="5500">
+                <div class="product-image">
+                    <div class="placeholder-image children-category">
+                        <i class="fas fa-crown"></i>
+                        <span data-en="Cultural Ceremony Set" data-am="ባህላዊ ሥነ ሥርዓት ስብስብ">Cultural Ceremony Set</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Cultural Ceremony Set" data-am="ባህላዊ ሥነ ሥርዓት ስብስብ">Cultural Ceremony Set</h3>
+                    <p data-en="Complete traditional Ethiopian ceremonial outfit for children attending Timkat, Meskel, and other cultural events" data-am="ጥምቀት፣ መስቀል እና ሌሎች ባህላዊ ዝግጅቶችን ለሚገኙ ልጆች ሙሉ ባህላዊ የኢትዮጵያ ሥነ ሥርዓት ልብስ">Complete traditional Ethiopian ceremonial outfit for children attending Timkat, Meskel, and other cultural events</p>
+                    <div class="product-price">5,500 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span>(21 reviews)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Casual Ethiopian Wear -->
+            <div class="product-card" data-age="preschool school" data-gender="unisex" data-occasion="casual" data-price="2200">
+                <div class="product-image">
+                    <div class="placeholder-image children-category">
+                        <i class="fas fa-tshirt"></i>
+                        <span data-en="Casual Ethiopian Wear" data-am="መደበኛ ያልሆነ የኢትዮጵያ ልብስ">Casual Ethiopian Wear</span>
+                    </div>
+                    <div class="product-overlay">
+                        <button class="btn-quick-view" data-en="Quick View" data-am="ፈጣን እይታ">Quick View</button>
+                        <button class="btn-customize" data-en="Customize" data-am="ማበጀት">Customize</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 data-en="Casual Ethiopian Wear" data-am="መደበኛ ያልሆነ የኢትዮጵያ ልብስ">Casual Ethiopian Wear</h3>
+                    <p data-en="Comfortable everyday Ethiopian clothing for children with traditional motifs and modern comfort" data-am="ከባህላዊ ንድፎች እና ዘመናዊ ምቾት ጋር ለልጆች ምቹ የዕለት ተዕለት የኢትዮጵያ ልብስ">Comfortable everyday Ethiopian clothing for children with traditional motifs and modern comfort</p>
+                    <div class="product-price">2,200 ETB</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span>(18 reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="category-cta">
+            <h2 data-en="Growing Fast? Need Custom Sizing?" data-am="በፍጥነት እያደጉ ነው? ብጁ መጠን ይፈልጋሉ?">Growing Fast? Need Custom Sizing?</h2>
+            <p data-en="Our children's clothing can be tailored to grow with your child, with adjustable features and custom sizing options." data-am="የእኛ የልጆች ልብሶች ከልጅዎ ጋር እንዲያድጉ፣ ሊስተካከሉ የሚችሉ ባህሪያት እና ብጁ የመጠን አማራጮች ሊኖራቸው ይችላል።">Our children's clothing can be tailored to grow with your child, with adjustable features and custom sizing options.</p>
+            <a href="custom-design.html" class="btn-primary" data-en="Start Custom Design" data-am="ብጁ ዲዛይን ጀምር">Start Custom Design</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Meqenet" data-am="መቀነት">Meqenet</h3>
+                    <p data-en="Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020." data-am="ከ2020 ጀምሮ ባህላዊ እና ዘመናዊ የኢትዮጵያ ልብስ ስፌት አገልግሎት በትክክለኛነት እና በዘመናዊ ውበት።">Crafting Ethiopian bespoke fashion with traditional precision and modern elegance since 2020.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About Us" data-am="ስለ እኛ">About Us</a></li>
+                        <li><a href="delivery.html" data-en="Delivery Info" data-am="የመላኪያ መረጃ">Delivery Info</a></li>
+                        <li><a href="feedback.html" data-en="Feedback" data-am="አስተያየት">Feedback</a></li>
+                        <li><a href="privacy.html" data-en="Privacy Policy" data-am="የግላዊነት ፖሊሲ">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Customer Service" data-am="የደንበኞች አገልግሎት">Customer Service</h4>
+                    <ul>
+                        <li><a href="faq.html" data-en="FAQ" data-am="ጥያቄዎች">FAQ</a></li>
+                        <li><a href="contact.html" data-en="Contact Us" data-am="ያግኙን">Contact Us</a></li>
+                        <li><a href="size-guide.html" data-en="Size Guide" data-am="የመጠን መመሪያ">Size Guide</a></li>
+                        <li><a href="returns.html" data-en="Returns" data-am="መመለሻ">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Connect With Us" data-am="ከእኛ ጋር ተገናኙ">Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Telegram"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved." data-am="© 2024 መቀነት የኢትዮጵያ ልብስ ስፌት። ሁሉም መብቶች የተጠበቁ ናቸው።">© 2024 Meqenet Ethiopian Custom Tailoring. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/collections.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/product-actions.js"></script>
+</body>
+</html>
